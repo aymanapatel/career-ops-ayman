@@ -1,4 +1,4 @@
-# CV -- Ayman Patel (AI generated)
+# CV -- Ayman Patel
 
 **Location:** London, UK  
 **Email:** ayman.patel97@gmail.com  
@@ -6,7 +6,8 @@
 **LinkedIn:** linkedin.com/in/aymanapatel  
 **GitHub:** github.com/aymanapatel  
 **Website:** aymanace2049.hashnode.dev  
-**Portfolio:** patelofthought.com/me
+**Portfolio:** patelofthought.com/me  
+**Credly:** https://www.credly.com/users/ayman-patel/badges/credly
 
 ## Professional Summary
 
@@ -18,8 +19,7 @@ Senior Full-Stack Engineer with 6+ years of production experience building syste
 **AI Engineering Fellow**  
 March 2026 - May 2026
 
-*Completed an intensive 4-module AI/ML engineering fellowship covering LLM architectures, AI agents, MLOps, and GPU performance engineering.*  
-*Built 12+ hands-on systems on Nvidia H100 infrastructure, spanning transformers, agent workflows, distributed training, and inference optimization.*
+*Completed an intensive five-module UK AI/ML engineering fellowship (AI agents, LLM architectures, MLOps, performance engineering, LLM post-training), building 12+ hands-on systems on Nvidia H100 infrastructure spanning transformers, agent workflows, distributed training and inference optimization.*
 
 **Module 1 — LLM Architectures:**
 - Built a complete transformer language model from scratch to understand why pre-norm (LayerNorm before each sublayer) trains more stably than the original post-norm layout. This meant implementing multi-head causal self-attention, position-wise feed-forward networks, and autoregressive generation with KV caching — then verifying causality by perturbing the last input token and confirming earlier outputs did not change.
@@ -50,8 +50,7 @@ March 2026 - May 2026
 **Senior Software Engineer**  
 March 2024 - August 2025
 
-*Owned platform architecture across React/TypeScript frontends, Spring APIs, caching, observability, CI/CD, and production incident response.*  
-*Translated PM requirements into technical specifications, user stories, and acceptance criteria while driving cross-country delivery across engineering teams.*
+*Owned platform architecture on Mastercard's customer onboarding platform — React/TypeScript frontends, Spring APIs, caching, observability, CI/CD and production incident response — translating PM requirements into technical specifications and driving cross-country delivery across engineering teams.*
 
 **Microfrontend platform & independent deployment**
 - Drove the design and rollout of a microfrontend platform using **Webpack Module Federation**, splitting a monolithic React frontend into independently deployable product modules.
@@ -82,8 +81,7 @@ March 2024 - August 2025
 **Software Engineer II**  
 March 2022 - February 2024
 
-*Built greenfield backend and frontend services, then hardened them through testing, performance work, and accessibility standards.*  
-*Served as a core maintainer for code quality, release reliability, and user-facing performance across React/TypeScript and Spring applications.*
+*Built greenfield React/TypeScript and Spring services for Mastercard's franchise and legal solution, then hardened them through testing, performance work and accessibility standards as a core maintainer for code quality, release reliability and user-facing performance.*
 
 - Built greenfield backend services in **Spring** and **Oracle** with **Hibernate** as the ORM layer
 - Built greenfield frontend services in **React + TypeScript** with state management using **Redux** and **RTK Query**
@@ -97,8 +95,7 @@ March 2022 - February 2024
 **Software Engineer I**  
 July 2019 - February 2022
 
-*Built enterprise workflow automation and security-integrated services for payment systems.*  
-*Worked across API design, BPMN/DMN/CMMN modelling, Jenkins delivery, and MDES tokenisation flows.*
+*Built enterprise workflow automation and security-integrated services for Mastercard's Workflow as a Service platform, spanning API design, BPMN/DMN/CMMN modelling, Jenkins delivery and MDES tokenisation flows.*
 
 - Designed and implemented RESTful APIs to automate BPM workflows using Camunda
 - Modelled complex business logic using BPMN, DMN, and CMMN standards
@@ -132,8 +129,8 @@ January 2019 - June 2019
 
 ## Talks / Seminars
 
-- **Seminar: Kafka Ecosystem** (October 2018) -- Delivered a technical seminar covering Kafka Architecture, Kafka Streams, Kafka Connect, and AMQP messaging patterns
-- **Seminar: Git and Version Control Systems** -- Presented an introductory talk on Git workflows and VCS best practices for undergraduate students at Parul University
+- **Seminar: Kafka Ecosystem** (October 2018) -- Delivered a technical seminar covering Kafka Architecture, Kafka Streams, Kafka Connect, and AMQP messaging patterns [Report](https://drive.google.com/file/d/1txqBQZaRxxT7wu5csBuIHUfi8DrRvUMU/view?usp=sharing\)
+- **Seminar: Git and Version Control Systems** -- Presented an introductory talk on Git workflows and VCS best practices for undergraduate students at Parul University [Link](https://www.linkedin.com/posts/aymanapatel_starting-the-year-with-a-presentation-to-share-6618043239972855808-f8Dd/)
 
 ## Skills
 
@@ -165,7 +162,7 @@ January 2019 - June 2019
   - Designed heuristics for circular wallet flows, buyer-diversity concentration, and repeated token swaps to flag inorganic volume.
 
 - **AI Hackathon | Vadodara, India | March 2025 | 3rd place**
-  - TODO
+  - Built a dynamic UI generator using Gemini Vision to interpret UX designs and generate React interfaces, backed by PGlite as an in-browser PostgreSQL store.
 
 - **AI Hackathon | Vadodara, India | September 2024 | 2nd place**
   - Developed a RAG-based internal documentation search system using LangChain and Chroma vector database.

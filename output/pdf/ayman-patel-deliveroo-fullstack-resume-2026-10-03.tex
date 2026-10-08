@@ -1,0 +1,167 @@
+% Ayman Patel - Deliveroo Fullstack Engineer
+% ATS-readable, single-column A4 resume using the Legora heading system.
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[a4paper,left=0.47in,right=0.47in,top=0.35in,bottom=0.38in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage[colorlinks=true,urlcolor=linkteal]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{linkteal}{RGB}{43,106,108}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\raggedbottom
+\raggedright
+\urlstyle{same}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+
+\newcommand{\resumeItem}[1]{\item #1}
+
+\newcommand{\resumeRole}[4]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\[1pt]
+    \textbf{#3} & \textit{#4}\\[2pt]
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeEducation}[4]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\[-1pt]
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{\small #2}
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProject}[3]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{\href{#2}{#1}} & \textbf{\small #3}
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeHackathon}[3]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\[-1pt]
+    \textit{#3} &
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newenvironment{resumeBullets}{%
+  \begin{itemize}[leftmargin=0.19in,label=\textbullet,itemsep=0.15pt,topsep=0.7pt,parsep=0pt,partopsep=0pt]
+}{%
+  \end{itemize}\vspace{0.5pt}
+}
+
+\newcommand{\resumeContext}[1]{\noindent\textit{\small #1}\par\vspace{1pt}}
+
+\begin{document}
+\begin{center}
+  {\Huge\scshape Ayman Patel}\\[1pt]
+  \small London, UK \;|\; \href{mailto:ayman.patel97@gmail.com}{ayman.patel97@gmail.com} \;|\; +44 7900 626876\\[-1pt]
+  \small \href{https://linkedin.com/in/aymanapatel}{\faLinkedin\ LinkedIn}
+  \quad \href{https://github.com/aymanapatel}{\faGithub\ GitHub}
+  \quad \href{https://patelofthought.com/me}{\faGlobe\ Portfolio}
+  \quad \href{https://www.credly.com/users/ayman-patel/badges/credly}{Credly}
+\end{center}
+\vspace{-9pt}
+
+\section{Professional Summary}
+Senior full-stack engineer with 6+ years at Mastercard delivering React and TypeScript web platforms with Java and Spring backend services. Owns ambiguous product work from self-authored PRDs and architecture through incremental rollout, production monitoring, and on-call response. Shipped cross-functional features within weeks, reduced incident MTTR by 40\%, and enabled 10+ product teams to deploy independently. London-based engineer with hands-on Go projects and daily AI-assisted coding experience building reusable MCP and agent workflows.
+
+\section{Technical Skills}
+\textbf{Frontend:} React, TypeScript, JavaScript, Redux Toolkit, RTK Query, Next.js, Webpack, Module Federation\\
+\textbf{Backend and data:} Java, Spring, Spring Data JPA, Hibernate, REST APIs, Go, FastAPI, PostgreSQL, Oracle, Redis, Kafka, gRPC\\
+\textbf{Cloud and delivery:} AWS, Docker, Kubernetes, Jenkins, Gradle, Akamai CDN, Envoy\\
+\textbf{Testing and operations:} Jest, React Testing Library, Playwright, Cypress, JUnit, Grafana, Splunk, Dynatrace, OpenTelemetry\\
+\textbf{AI engineering:} LLM APIs, LangGraph, Rasa, MCP, ReAct, RAG, Chroma, PyTorch, AI-assisted coding workflows
+
+\section{Work Experience}
+\resumeRole{Nebius Academy -- AI Engineering Fellowship}{Mar 2026 -- May 2026}{AI Engineering Fellow}{London, UK}
+\resumeContext{Completed an intensive fellowship covering LLM architectures, agent workflows, MLOps, and GPU performance engineering.}
+\begin{resumeBullets}
+  \resumeItem{Used AI-assisted coding workflows daily while building reusable agent components, including a shared MCP tool layer consumed by LangGraph, Rasa, and voice clients.}
+  \resumeItem{Cut 128-token generation time from \textbf{0.943s to 0.141s (6.69x faster)} by implementing KV caching and preallocated sequence buffers.}
+\end{resumeBullets}
+
+\resumeRole{Mastercard -- Customer Onboarding Platform}{Mar 2024 -- Aug 2025}{Senior Software Engineer}{Vadodara, India}
+\resumeContext{Built configurable customer-onboarding journeys and full-stack subscription and payment services.}
+\begin{resumeBullets}
+  \resumeItem{Led full-stack delivery across React, TypeScript, Redux Toolkit, RTK Query, Java, and Spring, evolving a monolith into a Webpack Module Federation platform for \textbf{10+ independently deployed product modules}.}
+  \resumeItem{Acted as technical lead on cross-functional initiatives, authored PRDs and technical specifications for new product features, and delivered working increments within weeks.}
+  \resumeItem{Contributed full-stack architecture expertise through Mastercard technical guilds, sharing patterns and trade-offs from React/TypeScript and Spring solutions delivered by the team.}
+  \resumeItem{Helped new engineers across countries become productive through architecture walkthroughs, delivery support, and hands-on technical guidance.}
+  \resumeItem{Built Spring, JPA, and Hibernate APIs with Kafka event flows, PostgreSQL JSONB, Redis caching, Resilience4j, Jenkins delivery pipelines, and production monitoring.}
+  \resumeItem{Improved web load performance by \textbf{30\%} through Akamai CDN and bundle optimisation; raised WCAG compliance by \textbf{40\%} and coached 10+ engineering teams on accessible delivery.}
+\end{resumeBullets}
+
+\resumeRole{Mastercard -- Legal Solutions Platform}{Mar 2022 -- Feb 2024}{Software Engineer II}{Vadodara, India}
+\resumeContext{Built AML and risk-assessment products used by legal professionals, spanning React/TypeScript frontends and Spring services.}
+\begin{resumeBullets}
+  \resumeItem{Built greenfield React and TypeScript applications with Redux/RTK Query plus Spring, Oracle, and Hibernate backend services, owning features end to end.}
+  \resumeItem{Joined the on-call rotation as first responder for production incidents while launching multiple products, reducing mean time to resolution (MTTR) by \textbf{40\%}.}
+  \resumeItem{Reached \textbf{95\% test coverage} with Jest and React Testing Library; used Playwright and Cypress, and cut the CI end-to-end suite from \textbf{8 hours to 3}.}
+\end{resumeBullets}
+
+\newpage
+
+\resumeRole{Mastercard -- Workflow as a Service}{Jul 2019 -- Feb 2022}{Software Engineer I}{Vadodara, India}
+\resumeContext{Built Camunda-based workflow services for internal Mastercard teams.}
+\begin{resumeBullets}
+  \resumeItem{Designed REST APIs and automated workflows with Camunda BPMN processes, DMN decision rules, and CMMN case management.}
+  \resumeItem{Maintained an HSM integration for MDES tokenisation and remediated findings from penetration-test reports.}
+  \resumeItem{Built a Jenkins CI/CD pipeline for a legacy Angular.js application using Grunt.}
+\end{resumeBullets}
+
+\resumeRole{Mastercard -- MDES CardArt}{Jan 2019 -- Jun 2019}{Software Engineering Intern}{Vadodara, India}
+\resumeContext{Built a backend image-serving service for MDES CardArt with a focus on payload efficiency and asynchronous delivery.}
+\begin{resumeBullets}
+  \resumeItem{Built a Spring WebFlux image service using ImageMagick compression, non-blocking Reactive Streams delivery, and test-driven development.}
+\end{resumeBullets}
+
+\section{Education}
+\resumeEducation{Queen Mary University of London}{London, UK}{MSc Advanced Computer Science}{Sep 2025 -- Sep 2026}
+\resumeEducation{Sardar Vallabhbhai Institute of Technology}{Surat, India}{Bachelor of Computer Science, GPA: 7.9/10}{Jul 2015 -- May 2019}
+
+\section{Projects}
+\resumeProject{Web Accessibility Repair Platform (MSc)}{https://github.com/aymanapatel/rl-a11y}{React, FastAPI, Playwright, axe-core}
+Collected aligned HTML, accessibility-tree, visual, screenshot, and axe-core data from \textbf{704 webpages}; generated repairs through FastAPI and React, improving page-level F1 by \textbf{34.1 points} and rule-level F1 by \textbf{30.6 points}.\par\vspace{2pt}
+
+\resumeProject{Go Microservices}{https://github.com/aymanapatel/golang-microservices}{Go, REST, Envoy, Kubernetes, gRPC}
+Built REST services with validation and OpenAPI documentation, then added Envoy load balancing, Kubernetes/WASM filters, and gRPC communication.\par\vspace{2pt}
+
+\resumeProject{Repository Summarizer}{https://github.com/aymanapatel/nebius-project}{FastAPI, LLMs, AST, Tree-sitter}
+Built an AI-assisted developer tool that extracts repository structure, prioritises source files, and generates readable summaries within a \textbf{7,000-token context budget}.\par\vspace{2pt}
+
+\section{Hackathons}
+\resumeHackathon{\{Tech: Europe\} Hackathon -- London, UK}{Jun 2026}{Most Secure Build Award (EUR 1,000 cash)}
+Built an AI research workflow integrating Tavily, Attio CRM, R\&D brief generation, and a voice interface; Aikido Security reported zero issues in the codebase.\par\vspace{2pt}
+
+\resumeHackathon{Encode Hackathon -- London, UK}{2025}{3rd place}
+Built Phantom Fraud, a Solana risk engine using Helius and OpenRouter APIs to analyse on-chain transactions and detect wash-trading patterns.\par\vspace{2pt}
+
+\resumeHackathon{AI Hackathon -- Vadodara, India}{Sep 2024}{2nd place}
+Built a LangChain and Chroma RAG search interface that returned grounded internal-document answers with source references.\par\vspace{2pt}
+
+\resumeHackathon{Technology Hackathon -- Vadodara, India}{2023}{2nd place}
+Migrated a React application to Next.js, improving page-load performance and enabling server-side rendering and static generation.
+
+\section{Writing}
+\textbf{Technical blog:} \href{https://patelofthought.com/blog}{Patel of Thought} -- 40+ articles spanning full-stack engineering, system design, observability, infrastructure, and AI systems; work featured in industry newsletters.\\[1pt]
+\textbf{Frontend engineering whitepapers:} Accessibility and microfrontend architecture; recognised by the Mastercard CTO, circulated to \textbf{200 engineers}, and adopted as internal references.
+
+\end{document}

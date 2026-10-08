@@ -1,0 +1,137 @@
+Ayman Patel
+London, United Kingdom | +44 7900 626876 | ayman.patel97@gmail.com
+linkedin.com/in/aymanapatel | github.com/aymanapatel | patelofthought.com/me
+Professional Summary
+Senior Software Engineer with 6+ years at Mastercard building Java and Spring systems, cloud-backed services, and automated
+delivery pipelines. Owned technical design and production delivery across Java, Gradle, Maven, Jenkins, Docker, Pivotal Cloud
+Foundry, AWS, and S3. Improved service availability by 15%, cut CI end-to-end testing from 8 hours to 3 hours, and led delivery
+across engineering, product, design, and operations teams.
+Work Experience
+Nebius Academy
+March 2026 - May 2026
+AI Engineering Fellow
+London, United Kingdom
+Completed an intensive AI/ML engineering fellowship spanning AI agents, LLM architectures, MLOps, performance engineering,
+and LLM post-training, with hands-on systems built on Nvidia H100 infrastructure.
+– LLM architectures: Implemented transformer components from scratch, including causal self-attention, pre-norm blocks,
+RoPE, Mixture of Experts routing, and LoRA adaptation.
+– Deterministic models: Built a Rasa Pro CALM booking flow where the LLM handled language understanding and Python
+enforced deposit, party-size, and time-based business rules.
+– MCP: Designed a shared Model Context Protocol tool layer so LangGraph, Rasa, and voice clients discovered and called the
+same tools without duplicated logic.
+– MLOps: Containerised training pipelines with Docker and ran distributed workloads on Kubernetes using DDP, SkyPilot,
+torchrun, and environment-driven configuration.
+Mastercard
+March 2024 - August 2025
+Senior Software Engineer
+Vadodara, India
+Owned platform architecture for Mastercard’s customer onboarding platform across React and TypeScript frontends, Spring APIs,
+caching, observability, CI/CD, and production incident response, while translating product requirements into technical specifications
+and driving cross-country delivery.
+– Owned architecture and delivery for Java and Spring services built with Gradle, translating business needs into technical
+designs and leading releases across engineering teams; delivered a {{placeholder}} improvement in release lead time.
+– Supported Pivotal Cloud Foundry applications during the move toward AWS public cloud, mapping platform autoscaling and
+health-check behaviour to AWS Auto Scaling Group patterns for instance recovery, scaling rules, and deployment controls.
+– Built AWS S3 object workflows using private bucket policies, pre-signed URLs, encryption, object versioning, and lifecycle
+rules for controlled access and retention.
+– Worked across Cloud Foundry buildpack staging and Docker image workflows, diagnosing dependency layers, base
+images, entrypoints, environment injection, health checks, and container lifecycle behaviour.
+– Implemented Resilience4j circuit-breaker and retry patterns across 5+ microservices, reducing cascading failures and
+improving system availability by 15%.
+– Drove a React and TypeScript microfrontend platform with Webpack Module Federation, enabling 10+ product teams to
+release independently and cutting coordination from days to hours.
+– Led Mastercard’s accessibility initiative, lifting WCAG compliance by 40%, coaching 10+ engineering teams, and adding
+accessible defaults to the internal design system.
+– Led delivery across engineers, PMs, designers, and operations teams; owned Jenkins pipelines, production releases,
+observability, and incident response from requirements through support.
+Mastercard
+March 2022 - February 2024
+Software Engineer II
+Vadodara, India
+Built greenfield React, TypeScript, and Spring services for Mastercard’s franchise and legal solution, then hardened them through
+testing, performance work, and accessibility standards as a core maintainer for code quality and release reliability.
+– Built greenfield Java and Spring services with Maven, Oracle, Hibernate, and REST APIs, owning implementation,
+dependency management, testing, and production maintenance.
+– Built React and TypeScript applications with Redux and RTK Query while maintaining code quality, performance, and
+accessibility standards.
+– Reached 95% test coverage with Jest and React Testing Library; cut the CI end-to-end suite from 8 hours to 3 hours
+using test splitting, parallel execution, selective retries, and environment-level caching.
+– Improved UI load performance by 30% through an Akamai CDN migration and created high-fidelity Figma prototypes in 2
+days when no UX designer was available.
+
+Mastercard
+July 2019 - February 2022
+Software Engineer I
+Vadodara, India
+Built enterprise workflow automation and security-integrated services for Mastercard’s Workflow as a Service platform, spanning
+API design, BPMN/DMN/CMMN modelling, Jenkins delivery, and MDES tokenisation flows.
+– Designed REST APIs and used the Camunda workflow engine to automate payment management and fulfilment, modelling
+processes, decisions, and cases with BPMN, DMN, and CMMN.
+– Created and deployed a Jenkins CI/CD pipeline for an AngularJS application, using Grunt to automate JavaScript build
+tasks within the delivery workflow.
+– Maintained an HSM integration for MDES tokenisation and remediated penetration-test findings to protect card data across
+payment flows.
+Mastercard
+January 2019 - June 2019
+Software Engineering Intern
+Vadodara, India
+Built a backend image-serving service for MDES CardArt, focusing on payload eﬀiciency, non-blocking delivery, and test-driven
+development.
+– Built an image-serving backend with Spring WebFlux, Reactive Streams, ImageMagick compression, and test-driven
+development for non-blocking MDES CardArt delivery.
+Projects
+Java CLI with GraalVM | Java, Picocli, Stack Overflow API
+– Built a Java command-line client and compiled it to a native binary with GraalVM for zero-JVM-startup execution.
+Go Microservices | REST, gRPC, OpenAPI, Envoy, Kubernetes
+– Built REST and gRPC services with request validation, OpenAPI documentation, Envoy load balancing, and
+Kubernetes/WASM filters.
+Web Accessibility Repair Platform | FastAPI, React, Playwright, LLMs
+– Collected browser data for 704 webpages and generated schema-constrained repairs, improving page-level F1 by 34.1 points.
+Awards and Honors
+{Tech: Europe} Hackathon, London | Most Secure Build Award
+June 2026
+– Built a platform that turned academic papers into investor-ready intelligence using an AI research agent and Tavily.
+– Saved corresponding authors to Attio CRM, generated R&D briefs, and added a voice interface; Aikido Security reported zero
+issues in the codebase.
+Encode Hackathon, London | 3rd place
+2025
+– Built Phantom Fraud, an AI financial-risk engine for Solana using Solana CLI, OpenRouter, and Helius APIs.
+– Designed heuristics for circular wallet flows, buyer concentration, and repeated token swaps to flag wash-trading patterns.
+AI Hackathon, Vadodara | 3rd place
+March 2025
+– Built a dynamic UI generator using Gemini Vision to interpret UX designs and generate React interfaces, backed by PGlite as
+an in-browser PostgreSQL store.
+AI Hackathon, Vadodara | 2nd place
+September 2024
+– Built a RAG documentation search system with LangChain and Chroma, returning grounded answers with source references.
+– Chunked and embedded internal documentation behind a question-and-answer interface.
+Technology Hackathon, Vadodara | 2nd place
+2023
+– Migrated a React application to Next.js, adding server-side rendering and static generation for key routes.
+Publications and Presentations
+Technical Writing - patelofthought.com/blog | Systems and AI engineering
+– Published 40+ technical articles on production trade-offs; work has been featured in industry newsletters, including eBPF.
+– Wrote Mastercard whitepapers on accessibility and microfrontends that earned CTO recognition and circulated to 200
+engineers.
+Kafka Ecosystem Seminar | Kafka Architecture, Streams, Connect, AMQP
+October 2018
+– Delivered a technical seminar on event-driven architecture and Kafka platform components.
+Git and Version Control Systems Seminar | Parul University
+– Presented Git workflows and version-control practices to undergraduate students.
+Education
+Queen Mary University of London
+London, United Kingdom
+MSc Advanced Computer Science
+September 2025 - September 2026
+Sardar Vallabhbhai Institute of Technology
+Surat, India
+Bachelor of Computer Science, GPA: 7.9/10
+July 2015 - May 2019
+Technical Skills
+Languages and backend: Java, Spring, Spring Data JPA, Hibernate, Python, Go, REST APIs, Microservices
+Build, delivery, and cloud: Gradle, Maven, Jenkins, Docker, Cloud Foundry/PCF, AWS (S3, EC2, Lambda, Auto Scaling
+Groups), Kubernetes, Terraform
+Data and messaging: PostgreSQL, Oracle, MongoDB, Redis, Kafka, RabbitMQ, Event Sourcing
+Testing and security: JUnit, Mockito, Jest, React Testing Library, Playwright, Cypress, Testcontainers, HSM,
+penetration-test remediation
+Observability: Grafana, OpenTelemetry, Splunk, Dynatrace, k6, InfluxDB
