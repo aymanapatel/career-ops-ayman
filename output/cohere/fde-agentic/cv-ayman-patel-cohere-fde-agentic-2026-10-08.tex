@@ -1,0 +1,216 @@
+%-------------------------
+% Career-Ops LaTeX CV Template
+% Based on: Gabriel Sison / sb2nov resume template
+% License: MIT
+%------------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Random Stuff %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-7pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Commands  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubheadingContinue}[2]{
+  \vspace{-3pt}
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{0pt}}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Heading  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+    \begin{center}
+        % NAME
+        {\Huge\scshape Ayman Patel}
+        % SUBHEADING
+        \\ London, United Kingdom \textbar{} +44 7900 626876\\
+        \small
+        % EMAIL
+        % EMAIL_URL already carries its scheme: sanitizeUrl() prefixes bare
+        % addresses with mailto:, so the template must not add a second one.
+        \href{mailto:ayman.patel97@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{ayman.patel97@gmail.com}} ~
+        % LINKEDIN
+        \href{https://linkedin.com/in/aymanapatel}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/aymanapatel}}  ~
+        % GITHUB
+        \href{https://github.com/aymanapatel}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/aymanapatel}}
+    \end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Summary  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Professional Summary}
+\small{Full-stack engineer who ships agentic workflows end-to-end -- from prototype to hardened production -- and translates ambiguous business needs into concrete technical specs. 6+ years at Mastercard owning regulated payment systems (HSM encryption, MDES tokenisation, penetration-test remediation) and leading cross-country delivery as de facto architect, PM, and UX designer. AI engineering depth from the Nebius Fellowship: ReAct agents that plan multi-step tool calls with output-integrity checks, an MCP shared tool layer integrating LLMs with tools and APIs, deterministic Python guardrails around model calls, and FastAPI services in Python -- plus production React/TypeScript frontend and Spring backend range to flex wherever the problem demands. Portfolio: \href{https://patelofthought.com/me}{patelofthought.com/me}.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Education  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Queen Mary University of London}{London, United Kingdom}
+      {MSc Advanced Computer Science}{September 2025 - September 2026}
+
+    \resumeSubheading
+      {Sardar Vallabhbhai Institute of Technology}{Surat, India}
+      {Bachelor of Computer Science (GPA: 7.9/10)}{July 2015 - May 2019}
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Experience  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Nebius Academy}{March 2026 - May 2026}
+      {AI Engineering Fellow}{London, United Kingdom}
+      \resumeItemListStart
+            \resumeItem{Built a \textbf{LangGraph ReAct research agent that plans and executes its own multi-step tool-calling sequence}, with a dataflow integrity check verifying every number in the final output against the tool log — agents that reason, plan, and act with verifiable, grounded results.}
+            \resumeItem{Designed an \textbf{MCP (Model Context Protocol) shared tool layer} integrating LLMs with tools, APIs, and data sources — tools registered once in an MCP server and called dynamically by multiple agent clients (LangGraph, Rasa, voice pipeline); a venue status change updated all clients instantly.}
+            \resumeItem{Implemented a Rasa Pro CALM deterministic flow where \textbf{Python enforces hard business rules} (deposit caps, party-size limits, time-based cutoffs) around LLM language understanding — an auditable, deterministic system where every decision is traceable: safety rules in code, language in the model.}
+            \resumeItem{Implemented a voice pipeline (STT to Agent to TTS) with \textbf{graceful degradation} — external-service failure falls back to text mode with a visible warning instead of crashing, mirroring how production agents must survive partial failure.}
+            \resumeItem{Cut 128-token LLM generation time from 0.943s to \textbf{0.141s (6.69x speedup)} by implementing KV caching and preallocated buffers — latency measured with CUDA-event profiling before optimizing.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mastercard -- Customer Onboarding Platform}{March 2024 - August 2025}
+      {Senior Software Engineer}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Owned the full scope of the platform end-to-end as the \textbf{de facto frontend/backend architect, UX designer, and product manager} — translated ambiguous business requirements into concrete technical specifications and user stories, driving cross-country delivery across engineering teams from design through production.}
+            \resumeItem{Owned platform architecture on the customer onboarding platform — Spring backend APIs, caching, \textbf{Grafana and OpenTelemetry observability}, Jenkins CI/CD, and production incident response as an on-call first responder (MTTR cut from days to hours).}
+            \resumeItem{Implemented \textbf{Resilience4j Circuit Breaker and Retry patterns across 5+ microservices}, reducing cascading failures during downstream outages and improving system availability by \textbf{15\%} — enterprise-grade reliability under partial failure.}
+            \resumeItem{Introduced \textbf{Redis} as a cache layer for frequently accessed API data and migrated static assets to an \textbf{Akamai CDN}, improving UI load performance by \textbf{30\%} on common user journeys.}
+            \resumeItem{Drove the design and rollout of a \textbf{microfrontend platform using Webpack Module Federation} — architectural standards (shared dependency boundaries, runtime module discovery, versioning contracts) that let \textbf{10+ product teams} ship independently, cutting release coordination from days to hours.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mastercard -- Franchise and Legal Solutions Platform}{March 2022 - February 2024}
+      {Software Engineer II}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Built greenfield \textbf{React/TypeScript frontends and Spring/Oracle backend services}, then hardened them through testing, performance work, and accessibility standards as core maintainer — flexing across frontend and backend as the problem demanded.}
+            \resumeItem{Wrote unit tests with Jest and React Testing Library and end-to-end tests with Playwright and Cypress, achieving \textbf{95\% test coverage}; reduced the CI e2e suite runtime \textbf{from 8 hours to 3 hours} via test splitting, parallel execution, selective retries, and caching.}
+            \resumeItem{Designed high-fidelity \textbf{Figma prototypes} to align product managers and stakeholders, creating UX in 2 days in the absence of a UX designer — shipped features within weeks with cross-functional teams.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mastercard -- Workflow as a Service Platform}{July 2019 - February 2022}
+      {Software Engineer I}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Developed and maintained a \textbf{Hardware Security Module (HSM) integration for mobile encryption using MDES tokenisation}, securing card data transmission across regulated payment flows — finance-industry security in production.}
+            \resumeItem{Reviewed \textbf{penetration-testing reports}, prioritized findings by risk, and delivered remediation to keep applications compliant with enterprise security and audit standards.}
+            \resumeItem{Designed and implemented RESTful APIs to automate BPM workflows using Camunda, modelling complex business logic with BPMN, DMN, and CMMN standards.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mastercard -- MDES CardArt}{January 2019 - June 2019}
+      {Software Engineering Intern}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Implemented a backend image-serving service for MDES CardArt with non-blocking Spring WebFlux and Reactive Streams request handling; practiced Test-Driven Development (TDD) to define behaviour upfront and support safe refactoring.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  PROJECTS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Personal Projects}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Web Accessibility Repair Platform} \emph{$|$ Python, FastAPI, React, LLM-guided Browser Use, Playwright, GAT/GraphSAGE}}{}
+      \resumeItemListStart
+            \resumeItem{Architected an end-to-end AI platform — from prototype to a served system: LLM-guided Browser Use and Playwright agents navigated public and authenticated pages collecting aligned HTML, axe-core, accessibility-tree, visual and screenshot data for \textbf{704 webpages}; trained routed GAT/GraphSAGE specialists; generated schema-constrained repairs through \textbf{FastAPI/React} with measurable evaluation — page-level F1 up \textbf{34.1 points}, rule-level F1 up \textbf{30.6 points}.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Nebius Project -- Repository Summarizer} \emph{$|$ Python, FastAPI, LLMs, AST, Tree-sitter}}{}
+      \resumeItemListStart
+            \resumeItem{Built an LLM-backed service in \textbf{Python with FastAPI} that generates human-readable summaries of GitHub repositories — AST and Tree-sitter code skeletons, intelligent file prioritization, and context assembly within a 7000-token limit; secured admission to the Nebius AI Engineering Fellowship.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Go Microservices} \emph{$|$ Go, REST, Gorilla Mux, gRPC, Envoy, Kubernetes}}{}
+      \resumeItemListStart
+            \resumeItem{Built a progressive Go microservices project (personal) spanning standard-library REST APIs, custom request validation, Swagger/OpenAPI documentation, Envoy-based service mesh and load balancing with K8s/WASM filters, and gRPC — distributed systems beyond the day job.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  AWARDS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Awards \& Honors}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Most Secure Build Award (1,000 EUR cash) -- AI research agent, Attio CRM, Tavily, voice agent} \emph{$|$ \{Tech: Europe\} Hackathon, London -- partners: Attio, Tavily, Google DeepMind}}{2026}
+
+    \resumeProjectHeading
+      {\textbf{3rd Place -- Phantom Fraud, AI-powered financial risk engine} \emph{$|$ Encode Hackathon, London}}{2025}
+
+    \resumeProjectHeading
+      {\textbf{2nd Place -- RAG-based internal documentation search (LangChain, Chroma)} \emph{$|$ AI Hackathon, Vadodara}}{2024}
+\resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Technical Skills  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Technical Skills}
+\vspace{-7pt}
+\begin{itemize}
+[leftmargin=0.15in, label={}]\small{\item{
+        \textbf{Languages}{: Python, TypeScript, Java, Go} \\
+        \textbf{AI/LLM Engineering}{: LangGraph, LangChain, RAG, Chroma, Vector Databases, Multi-Agent Systems, ReAct Pattern, MCP (Model Context Protocol), LLM APIs, FastAPI, PyTorch, Transformers, LoRA} \\
+        \textbf{Backend \& Distributed Systems}{: Spring, Spring Data JPA, Hibernate, REST APIs, Microservices, Event Sourcing, CQRS, Kafka, Redis, PostgreSQL, MongoDB} \\
+        \textbf{Frontend}{: React, TypeScript, Redux Toolkit, RTK Query, Next.js, Webpack, Module Federation} \\
+        \textbf{Cloud \& Infrastructure}{: Docker, Kubernetes, Terraform, AWS (S3, Lambda, EC2), Jenkins} \\
+        \textbf{Observability \& Evaluation}{: Grafana, OpenTelemetry, Prometheus, Splunk, Dynatrace, k6, InfluxDB} \\
+}}
+\end{itemize}
+
+%%%%  END  %%%%
+
+\end{document}

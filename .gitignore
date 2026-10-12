@@ -24,6 +24,9 @@ data/scan-history.tsv
 reports/*.md
 !reports/.gitkeep
 output/*html
+# Generated resume PDFs stay local. Source files remain eligible for version
+# control, and PDFs elsewhere in the repository are unaffected.
+/output/**/*.pdf
 !output/.gitkeep
 batch/logs/*
 !batch/logs/.gitkeep

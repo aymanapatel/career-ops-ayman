@@ -49,7 +49,14 @@
      - Show the per-step token breakdown after a batch run.
      - Save PDFs date-first: YYYY-MM-DD-company.pdf -->
 
-(none yet -- add yours above)
+- Store every generated resume and its editable/rendering companions under
+  `output/<company-slug>/<role-or-job-id-slug>/`.
+- Keep multiple roles for the same company in separate role or job-ID
+  directories. Preserve a real job ID when one is available.
+- Use `output/general/<variant>/` for generic resumes that are not tied to a
+  company.
+- Do not place resumes directly in `output/` or in a shared `output/pdf/`
+  directory.
 
 ## Off-Limits
 

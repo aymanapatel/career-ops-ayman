@@ -1,0 +1,204 @@
+%-------------------------
+% Career-Ops LaTeX CV Template
+% Based on: Gabriel Sison / sb2nov resume template
+% License: MIT
+%------------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Random Stuff %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-7pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Commands  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubheadingContinue}[2]{
+  \vspace{-3pt}
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{0pt}}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Heading  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+    \begin{center}
+        % NAME
+        {\Huge\scshape Ayman Patel}
+        % SUBHEADING
+        \\ London, United Kingdom \textbar{} +44 7900 626876 \textbar{} Skilled Worker visa sponsorship required\\
+        \small
+        % EMAIL
+        % EMAIL_URL already carries its scheme: sanitizeUrl() prefixes bare
+        % addresses with mailto:, so the template must not add a second one.
+        \href{mailto:ayman.patel97@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{ayman.patel97@gmail.com}} ~
+        % LINKEDIN
+        \href{https://linkedin.com/in/aymanapatel}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/aymanapatel}}  ~
+        % GITHUB
+        \href{https://github.com/aymanapatel}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/aymanapatel}}
+    \end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Summary  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Professional Summary}
+\small{Full-stack engineer with 6+ years of production experience and a track record of hands-on technical leadership across Java and Spring REST APIs, React and TypeScript platforms, microservices, PostgreSQL, Kafka, CI/CD, observability, and incident response at Mastercard. Led cross-region delivery as a de facto architect and product partner, enabled 10+ teams to release independently, and coached 10+ teams on engineering standards. Combines hands-on production delivery with architecture ownership, stakeholder alignment, and measurable process improvement.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Experience  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Mastercard - Customer Onboarding Platform}{March 2024 - August 2025}
+      {Senior Software Engineer}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Led cross-region full-stack delivery as the de facto architect and product partner, translating stakeholder requirements into technical specifications and user stories while driving end-to-end production delivery.}
+            \resumeItem{Drove the architecture and rollout of a Webpack Module Federation platform that enabled \textbf{10+ product teams} to ship reliable production changes on independent release cadences, cutting coordination from days to hours.}
+            \resumeItem{Defined shared dependency boundaries, runtime module discovery and versioning contracts so teams could upgrade libraries locally without breaking the integrated customer experience.}
+            \resumeItem{Led Mastercard's accessibility initiative, lifting WCAG compliance scores by \textbf{40\%}, coaching \textbf{10+ engineering teams}, and embedding accessible patterns into code review and CI.}
+            \resumeItem{Authored company-wide whitepapers on accessibility and microfrontend architecture that earned CTO recognition and became internal reference material circulated to \textbf{200 engineers}.}
+            \resumeItem{Developed production backend services with \textbf{Spring, Spring Data JPA, Hibernate, REST APIs, API Gateway and Kafka} event-sourcing patterns for asynchronous, auditable flows.}
+            \resumeItem{Used \textbf{PostgreSQL JSONB} to support dynamic form schemas without database migrations and introduced Redis caching to reduce repeated backend calls.}
+            \resumeItem{Implemented Resilience4j Circuit Breaker and Retry patterns across \textbf{5+ microservices}, reducing cascading failures and improving system availability by \textbf{15\%}.}
+            \resumeItem{Owned frontend observability with Grafana and OpenTelemetry and ran k6 load tests backed by InfluxDB, exposing performance regressions before production releases.}
+            \resumeItem{Owned Jenkins CI/CD from staging to production and used Splunk, Grafana and Dynatrace for incident response, reducing diagnosis and recovery from days to hours.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mastercard - Franchise and Legal Solutions Platform}{March 2022 - February 2024}
+      {Software Engineer II}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Built greenfield full-stack applications with \textbf{Spring, Oracle, Hibernate, React and TypeScript}, serving as a core maintainer for engineering quality, release reliability and accessibility.}
+            \resumeItem{Reduced the CI end-to-end test suite from \textbf{8 hours to 3 hours} through test splitting, parallel execution, selective retries and environment-level caching.}
+            \resumeItem{Created high-fidelity Figma prototypes in two days when no UX designer was available, aligning product managers and stakeholders before implementation.}
+      \resumeItemListEnd
+
+    \newpage
+    \resumeSubheading
+      {Mastercard - Workflow as a Service Platform}{July 2019 - February 2022}
+      {Software Engineer I}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Designed and delivered \textbf{RESTful APIs} for Camunda workflow automation and modelled complex business rules with BPMN, DMN and CMMN.}
+            \resumeItem{Designed a Jenkins CI/CD pipeline and maintained an HSM integration using MDES tokenisation, combining production delivery with security remediation.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mastercard - MDES CardArt}{January 2019 - June 2019}
+      {Software Engineering Intern}{Vadodara, India}
+      \resumeItemListStart
+            \resumeItem{Built a backend image-serving service with Spring WebFlux and Reactive Streams, using ImageMagick compression and test-driven development for dependable asynchronous delivery.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Nebius Academy}{March 2026 - May 2026}
+      {AI Engineering Fellow}{London, United Kingdom}
+      \resumeItemListStart
+            \resumeItem{Deployed distributed training on \textbf{Kubernetes across 2 Nvidia H100 nodes}, using Docker, version-controlled job specifications, SkyPilot and torchrun for reproducible delivery.}
+            \resumeItem{Improved 128-token LLM generation from 0.943 seconds to \textbf{0.141 seconds (6.69x faster)} by implementing KV caching and preallocated sequence buffers.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Education  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Queen Mary University of London}{London, United Kingdom}
+      {MSc Advanced Computer Science}{September 2025 - September 2026}
+
+    \resumeSubheading
+      {Sardar Vallabhbhai Institute of Technology}{Surat, India}
+      {Bachelor of Computer Science (GPA: 7.9/10)}{July 2015 - May 2019}
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  PROJECTS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Personal Projects}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\href{https://github.com/aymanapatel/golang-microservices}{\textbf{Go Microservices}} \emph{$|$ Go, REST, gRPC, Envoy, Docker, Kubernetes}}{}
+      \resumeItemListStart
+            \resumeItem{Built a progressive microservices project spanning REST APIs, request validation, OpenAPI documentation, gRPC, and Envoy-based service mesh and load balancing with Kubernetes and WASM filters.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\href{https://github.com/aymanapatel/rl-a11y}{\textbf{Web Accessibility Repair Platform}} \emph{$|$ Python, FastAPI, React, Playwright, GAT/GraphSAGE}}{2026}
+      \resumeItemListStart
+            \resumeItem{Architected an end-to-end platform covering \textbf{704 webpages}, improving page-level F1 by \textbf{34.1 points} and rule-level F1 by \textbf{30.6 points} over the initial architecture.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\href{https://github.com/aymanapatel/java-cli}{\textbf{Java CLI using GraalVM}} \emph{$|$ Java, Picocli, GraalVM}}{}
+      \resumeItemListStart
+            \resumeItem{Built a Java CLI to query the Stack Overflow API, then compiled it to a native binary with GraalVM for zero-JVM-startup execution.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Technical Skills  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Technical Skills}
+\vspace{-7pt}
+\begin{itemize}
+[leftmargin=0.15in, label={}]\small{\item{
+        \textbf{Full-Stack Engineering}{: Java, Spring, Spring Data JPA, Hibernate, React, TypeScript, Redux Toolkit, REST APIs} \\
+        \textbf{Architecture and Data}{: Microservices, API Gateway, Event Sourcing, Kafka, PostgreSQL, Oracle, Redis} \\
+        \textbf{Delivery and Reliability}{: Jenkins, Gradle, Docker, Kubernetes, CI/CD, Resilience4j, Production Incident Response} \\
+        \textbf{Observability and Testing}{: Grafana, OpenTelemetry, Splunk, Dynatrace, k6, JUnit, Jest, Playwright, Cypress} \\
+        \textbf{Technical Leadership}{: Architecture Ownership, Cross-Region Delivery, Stakeholder Alignment, Engineering Coaching, Process Improvement} \\
+}}
+\end{itemize}
+
+%%%%  END  %%%%
+
+\end{document}
