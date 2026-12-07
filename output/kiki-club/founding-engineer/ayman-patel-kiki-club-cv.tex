@@ -1,0 +1,244 @@
+% Target: Kiki Club -- Founding Software Engineer (London, UK)
+% Sources: cv.md and config/profile.yml (zero fabricated claims)
+% Voice: Direct, YC-founder-ready, concrete engineering stories
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\usepackage{charter}
+\usepackage[scaled=0.93]{helvet}
+\usepackage{microtype}
+\usepackage[a4paper,top=10.5mm,bottom=11.5mm,left=13.5mm,right=13.5mm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{ink}{HTML}{16181A}
+\definecolor{accent}{HTML}{16425B}
+\definecolor{muted}{HTML}{525A62}
+\definecolor{linkblue}{HTML}{1A528C}
+\definecolor{softbg}{HTML}{F3F6F8}
+\definecolor{rulegray}{HTML}{D2DCE2}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=linkblue,
+  linkcolor=linkblue,
+  citecolor=linkblue,
+  pdfborder={0 0 0},
+  pdftitle={Ayman Patel - Founding Software Engineer - Kiki Club},
+  pdfauthor={Ayman Patel}
+}
+
+\color{ink}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Ayman Patel | Founding Software Engineer | Kiki Club}
+\fancyfoot[R]{\sffamily\footnotesize\color{muted}Page \thepage}
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+  \fancyfoot[R]{\sffamily\footnotesize\color{muted}Page \thepage}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\renewcommand{\baselinestretch}{1.05}
+\raggedbottom
+\raggedright
+\emergencystretch=2em
+
+\titleformat{\section}
+  {\sffamily\fontsize{10.2}{11.8}\selectfont\bfseries\color{accent}}
+  {}
+  {0pt}
+  {\MakeUppercase}
+  [\vspace{-3pt}{\color{rulegray}\rule{\textwidth}{0.8pt}}]
+\titlespacing*{\section}{0pt}{7.5pt}{3.5pt}
+
+\setlist[itemize]{
+  leftmargin=11pt,
+  itemsep=1.5pt,
+  topsep=1.8pt,
+  parsep=0pt,
+  partopsep=0pt,
+  label={\color{accent}\small\textbullet}
+}
+
+\newcommand{\roleheader}[4]{\vspace{3pt}\noindent\begin{minipage}{\textwidth}{\sffamily\bfseries\fontsize{10}{11.5}\selectfont\color{ink}#1}\hfill{\sffamily\footnotesize\color{muted}#2}\\[0.5pt]{\sffamily\small\bfseries\color{accent}#3}\hfill{\sffamily\footnotesize\itshape\color{muted}#4}\end{minipage}\par\nopagebreak[4]\vspace{1pt}}
+
+\newcommand{\rolecontext}[1]{{\small\itshape\color{muted}#1}\par\nopagebreak[4]\vspace{1.2pt}}
+
+\newcommand{\hackheader}[4]{\vspace{1.8pt}{\sffamily\bfseries\small\color{ink}#1}\ {\sffamily\small\color{accent}\textbf{| #2}}\hfill{\sffamily\footnotesize\color{muted}#3 | #4}\par\nopagebreak[4]}
+
+\newcommand{\projectrow}[4]{\vspace{1.5pt}\href{#2}{\sffamily\bfseries\small\color{linkblue}#1}\ {\sffamily\footnotesize\color{muted}(#3)}\par\nopagebreak[4]{\small #4}\par\vspace{1pt}}
+
+\newcommand{\calloutbox}[1]{\vspace{4pt}\noindent\colorbox{softbg}{\parbox{\dimexpr\textwidth-2\fboxsep\relax}{\vspace{2.5pt}#1\vspace{2.5pt}}}\par\vspace{2pt}}
+
+\begin{document}
+\thispagestyle{firstpage}
+\fontsize{9.4}{11.1}\selectfont
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+  {\sffamily\bfseries\fontsize{21}{23}\selectfont\color{ink}Ayman Patel} &
+  {\sffamily\small\color{muted}London, UK | \href{tel:+447900626876}{+44 7900 626876}} \\
+  {\sffamily\normalsize\bfseries\color{accent}Founding Full-Stack \& AI Engineer} &
+  {\sffamily\small\href{mailto:ayman.patel97@gmail.com}{ayman.patel97@gmail.com}} \\
+\end{tabularx}
+\vspace{2pt}
+{\sffamily\footnotesize
+  \href{https://patelofthought.com/me}{patelofthought.com/me}
+  \ {\color{rulegray}|}\ 
+  \href{https://patelofthought.com/blog}{patelofthought.com/blog}
+  \ {\color{rulegray}|}\ 
+  \href{https://aymanace2049.hashnode.dev}{aymanace2049.hashnode.dev}
+  \ {\color{rulegray}|}\ 
+  \href{https://github.com/aymanapatel}{github.com/aymanapatel}
+  \ {\color{rulegray}|}\ 
+  \href{https://linkedin.com/in/aymanapatel}{linkedin.com/in/aymanapatel}
+}
+\vspace{2.5pt}
+{\color{accent}\rule{\textwidth}{1.3pt}}
+
+\section{The Story}
+
+I have spent 6+ years shipping production web products, backend APIs, and payment flows at Mastercard, then moved to London to complete an MSc in Advanced Computer Science at Queen Mary University of London and go deep on applied AI at the Nebius AI Engineering Fellowship.
+
+\vspace{3.5pt}
+At Mastercard, I rarely stayed inside a narrow lane. I turned vague product goals into specs, drew high-fidelity Figma flows in 2 days when we had no UX designer, split a monolith into a React and TypeScript platform for 10+ teams, shipped payment gateway flows, ran 50+ full-stack technical interviews, and stayed on call when production broke.
+
+\vspace{3.5pt}
+At Nebius Academy, I built the systems behind Kiki Club's upcoming roadmap: LoRA fine-tuning that shifts a model's voice using 0.65\% trainable weights, LangGraph agents that verify every claim against tool logs so they never fabricate facts, deterministic Python booking guardrails, and a 6.69× LLM inference speedup on Nvidia H100 GPUs. Outside work, I ship fast under pressure (5 hackathon placements across London and India) and write 40+ technical articles explaining the engineering trade-offs behind real systems.
+
+\calloutbox{
+  {\sffamily\bfseries\footnotesize\color{accent}BUILDER SNAPSHOT FOR KIKI CLUB}\vspace{2pt}
+  \begin{itemize}[leftmargin=10pt,itemsep=1.6pt,topsep=1pt]
+    \item \textbf{Core stack overlap:} Production React, TypeScript, Vite, Next.js, Figma, PostgreSQL (including JSONB), AWS (S3, Lambda, EC2), Terraform, Docker, Kubernetes, Redis, Kafka, Playwright, Jest, and PyTorch.
+    \item \textbf{Mutual-friend AI readiness:} Built LoRA voice and tone adaptation from scratch (3 MB adapter vs 500 MB checkpoint), anti-hallucination tool-log checks, Rasa CALM booking rules, shared MCP tools, RAG with Chroma, and GAT/GraphSAGE graph models.
+    \item \textbf{Trust, payments \& zero-issue security:} Shipped MPGS hosted checkout and tokenised recurring payments, fixed OWASP Top 10 and pen-test findings, built on-chain wash-trading heuristics, and won Aikido Security's Most Secure Build (zero issues) in a London hackathon.
+    \item \textbf{Founding-engineer habits:} Owned cross-country delivery as de facto architect, PM, and UX designer; hired across 50+ full-stack interviews; circulated CTO-recognised architecture whitepapers to 200 engineers.
+  \end{itemize}
+}
+
+\section{Work Experience}
+
+\roleheader{Nebius Academy}{London, UK}{AI Engineering Fellow}{March 2026 - May 2026}
+\rolecontext{Intensive five-module UK AI/ML engineering fellowship covering LLM architectures, AI agents, MLOps, GPU performance, and post-training; built 12+ hands-on systems on Nvidia H100 infrastructure.}
+\begin{itemize}
+  \item \textbf{Anti-hallucination agents \& deterministic booking rules:} Built a LangGraph ReAct research agent with a dataflow integrity check verifying every output number (venue price, weather, headcount) against tool logs so fabricated claims get caught automatically. Paired it with a Rasa Pro CALM booking flow where LLMs handle language while Python enforces hard rules (deposit caps, party-size limits, time cutoffs).
+  \item \textbf{Shared agent tooling \& reliable handoffs:} Designed an MCP (Model Context Protocol) shared tool layer across LangGraph, Rasa, and a voice pipeline (STT $\rightarrow$ Agent $\rightarrow$ TTS) so flipping a venue from ``available'' to ``full'' updated all clients with zero code changes. Bridged exploratory research and deterministic booking with atomic file IPC to prevent race conditions, and added graceful text fallback when Speechmatics credentials were missing.
+  \item \textbf{LoRA tone adaptation \& LLM internals from scratch:} Implemented LoRA from scratch on 124M-parameter GPT-2, freezing base weights and training only \textbf{\textasciitilde 811K (0.65\%)} adapter parameters to shift prose into pseudo-Elizabethan diction (``thou'', ``thee'', ``lord''), producing a \textbf{3 MB} adapter instead of a \textbf{500 MB} checkpoint. Also built a pre-norm causal transformer, top-K Mixture of Experts with capacity limits and drop-rate tracking, and RoPE verified to within \textbf{1e-5} norm preservation.
+  \item \textbf{6.69× faster LLM inference \& H100 MLOps:} Cut 128-token generation from \textbf{0.943s to 0.141s} via KV caching and preallocated sequence buffers. Profiled CUDA kernels on a roofline model (\texttt{torch.profiler}, \texttt{torch.compile} fusion jumping from \textbf{0.083 to 32 FLOP/Byte}). Deployed DDP training on Kubernetes across \textbf{2× Nvidia H100 nodes} using Docker, SkyPilot, and \texttt{torchrun}, and monitored NCCL network initialization across nodes to isolate OPT-1.3B loss divergence.
+\end{itemize}
+
+\newpage
+
+\section{Work Experience (Continued)}
+
+\roleheader{Mastercard}{Vadodara, India}{Senior Software Engineer}{March 2024 - August 2025}
+\rolecontext{Owned platform architecture on Mastercard's customer onboarding platform: React/TypeScript frontends, Java/Spring APIs, payments, caching, observability, CI/CD, and production incident response.}
+\begin{itemize}
+  \item \textbf{Wearing every product hat \& hiring:} Led cross-country projects as de facto frontend/backend architect, UX designer, and PM, translating requirements into specs and user stories. Conducted \textbf{50+ full-stack technical interviews} assessing frontend and backend engineers.
+  \item \textbf{Microfrontend platform for independent shipping:} Designed and rolled out a Webpack Module Federation platform in React, TypeScript, Redux Toolkit, and RTK Query, splitting a monolithic frontend so \textbf{10+ product teams} deploy independently and cutting cross-team release coordination from \textbf{days to hours}.
+  \item \textbf{Payments end-to-end:} Owned the payment workstream for a B2B subscription capability, connecting Mastercard Payment Gateway Services (MPGS) hosted payment fields in React/JavaScript with Java/Spring stateless session-token services for tokenised recurring payments through production support.
+  \item \textbf{PostgreSQL, APIs \& fault tolerance:} Built Spring, Spring Data JPA, and Hibernate APIs, API Gateway + Kafka event-sourcing flows, and \textbf{PostgreSQL JSONB} configurable forms so business teams could add form fields without database migrations. Added Redis API caching and Resilience4j circuit breakers and retries across \textbf{5+ microservices}, lifting system availability by \textbf{15\%}.
+  \item \textbf{Speed, observability \& incident ownership:} Cut UI load times by \textbf{30\%} by moving static assets to Akamai CDN and tuning bundle delivery. Wired Grafana + OpenTelemetry client-side traces, ran k6 load tests into InfluxDB, and owned Jenkins CI/CD plus Splunk/Dynatrace root-cause analysis, cutting mean time to resolution from \textbf{days to hours}.
+  \item \textbf{Design system \& accessibility leadership:} Served as Accessibility Champion, lifting WCAG compliance scores by \textbf{40\%}, coaching \textbf{10+ engineering teams}, embedding checks into CI, and shipping \textbf{5} additions and fixes to Mastercard's internal design system.
+\end{itemize}
+
+\roleheader{Mastercard}{Vadodara, India}{Software Engineer II}{March 2022 - February 2024}
+\rolecontext{Built greenfield React/TypeScript and Java/Spring services for Mastercard's franchise and legal solution; core maintainer for speed, testing, security, and accessibility.}
+\begin{itemize}
+  \item \textbf{Greenfield full-stack \& rapid UX:} Built React, TypeScript, Redux, and Java/Spring/Oracle/Hibernate services plus Gradle build pipelines. Designed high-fidelity \textbf{Figma prototypes in 2 days} when no UX designer was available to unblock PMs and stakeholders.
+  \item \textbf{Security \& API contracts:} Secured service-to-service traffic with Spring Security and OAuth 2.0, validated cross-version API compatibility using Spring Cloud Contract, and remediated \textbf{OWASP Top 10} and penetration-test findings across React and Java/Spring applications.
+  \item \textbf{Fast tests \& JVM profiling:} Reached \textbf{95\% test coverage} across Jest, React Testing Library, Playwright, and Cypress; cut CI end-to-end runtime from \textbf{8 hours to 3 hours} via test splitting, parallel execution, selective retries, and caching. Profiled JVM CPU and memory bottlenecks with flame graphs and GC diagnostics.
+\end{itemize}
+
+\roleheader{Mastercard}{Vadodara, India}{Software Engineer I}{July 2019 - February 2022}
+\rolecontext{Built enterprise workflow automation and security-focused services for Mastercard's Workflow as a Service platform.}
+\begin{itemize}
+  \item Designed and built RESTful APIs and modelled BPMN, DMN, and CMMN business logic with Camunda, and deployed an Angular.js application using Grunt.js and Jenkins.
+  \item Maintained a Hardware Security Module (HSM) integration for mobile encryption via MDES tokenisation, and prioritised and fixed penetration-test findings to keep applications compliant with enterprise security standards.
+\end{itemize}
+
+\roleheader{Mastercard}{Vadodara, India}{Software Engineering Intern}{January 2019 - June 2019}
+\begin{itemize}
+  \item Built a non-blocking MDES CardArt image-serving service with Spring WebFlux and Reactive Streams, shrinking payloads with ImageMagick compression and practising TDD for safe refactoring.
+\end{itemize}
+
+\section{Education}
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+  {\sffamily\bfseries\small MSc Advanced Computer Science}, Queen Mary University of London, UK & {\sffamily\footnotesize\color{muted}September 2025 - September 2026} \\[2pt]
+  {\sffamily\bfseries\small Bachelor of Computer Science}, Sardar Vallabhbhai Institute of Technology, Surat, India {\footnotesize\color{muted}(GPA: 7.9/10)} & {\sffamily\footnotesize\color{muted}July 2015 - May 2019} \\
+\end{tabularx}
+
+\newpage
+\fontsize{9.0}{10.5}\selectfont
+\titlespacing*{\section}{0pt}{5.5pt}{2.5pt}
+\setlist[itemize]{leftmargin=11pt,itemsep=1.0pt,topsep=1.2pt,parsep=0pt,partopsep=0pt,label={\color{accent}\small\textbullet}}
+
+\section{Hackathons (5 Placements Across London \& India)}
+
+\hackheader{\{Tech: Europe\} Hackathon}{Most Secure Build Award (EUR 1,000 cash)}{London, UK}{June 2026}
+\begin{itemize}
+  \item Built a plain-English scientific diligence platform (e.g.\ ``Ozempic in a pill'') turning academic papers into investor-ready biotech intelligence. An AI research agent expanded queries into scientific terms, searched PubMed and OpenAlex via Tavily, and generated scorecards covering drug target, disease, mechanism, and commercial viability.
+  \item Saved corresponding authors directly as leads in Attio CRM and added one-click R\&D brief generation plus a voice agent for hands-free review (partners: Attio, Tavily, Google DeepMind). Recognised by Aikido Security for the most secure codebase with \textbf{zero issues detected}, even under last-minute demo pressure in an npm ecosystem.
+\end{itemize}
+
+\hackheader{Encode Hackathon}{3rd Place}{London, UK}{2025}
+\begin{itemize}
+  \item Built \textbf{Phantom Fraud}, an AI-powered financial risk engine for Solana using Solana CLI, OpenRouter, and Helius APIs to fetch and parse on-chain transactions, with heuristics for circular wallet flows, buyer-diversity concentration, and repeated token swaps to flag wash trading and inorganic volume.
+\end{itemize}
+
+\hackheader{AI Hackathon}{3rd Place}{Vadodara, India}{March 2025}
+\begin{itemize}
+  \item Built a UI generator using Gemini Vision to turn UX designs into working React interfaces, backed by PGlite as an in-browser PostgreSQL store.
+\end{itemize}
+
+\hackheader{AI Hackathon}{2nd Place}{Vadodara, India}{September 2024}
+\begin{itemize}
+  \item Built a RAG internal documentation search system using LangChain and the Chroma vector database; chunked and embedded internal documents to expose a Q\&A interface returning grounded answers with source references.
+\end{itemize}
+
+\hackheader{Technology Hackathon}{2nd Place}{Vadodara, India}{2023}
+\begin{itemize}
+  \item Migrated a React application to \textbf{Next.js}, improving page-load speed and enabling server-side rendering and static generation for key routes.
+\end{itemize}
+
+\section{Selected Engineering Projects}
+
+\projectrow{Web Accessibility Repair Platform}{https://github.com/aymanapatel/rl-a11y}{Python, Playwright, Browser Use, GAT/GraphSAGE, FastAPI, React}{Built an end-to-end web-accessibility platform using LLM-guided Browser Use and Playwright to navigate public/authenticated pages and collect aligned HTML, axe-core, accessibility-tree, visual, and screenshot data for \textbf{704 webpages}. Trained routed \textbf{GAT/GraphSAGE} specialists and generated schema-constrained repairs via FastAPI/React, improving page-level F1 by \textbf{34.1 points} and rule-level F1 by \textbf{30.6 points} over the initial architecture.}
+
+\projectrow{Repository Summarizer (Nebius Admission Project)}{https://github.com/aymanapatel/nebius-project}{Python, FastAPI, AST, Tree-sitter, LLMs}{Built a GitHub repository summariser using FastAPI and LLMs that extracts code skeletons via AST and Tree-sitter, ranks key source files, and assembles context inside a \textbf{7000-token} limit. Secured admission into the Nebius AI Engineering Fellowship.}
+
+\projectrow{Go Microservices}{https://github.com/aymanapatel/golang-microservices}{Go, REST, Gorilla Mux, Swagger/OpenAPI, Envoy, Kubernetes/WASM, gRPC}{Personal project spanning standard-library REST APIs, Gorilla Mux custom request validation, Swagger/OpenAPI docs, Envoy service mesh/load balancing with Kubernetes/WASM filters, and gRPC.}
+
+\projectrow{Java CLI using GraalVM}{https://github.com/aymanapatel/java-cli}{Java, Picocli, GraalVM}{Built a Picocli CLI querying the Stack Overflow API and compiled it to a native binary with GraalVM for zero-JVM-startup execution.}
+
+\section{Technical Writing \& Talks}
+\begin{itemize}
+  \item \textbf{Personal Blog: Patel of Thought} (\href{https://patelofthought.com/blog}{patelofthought.com/blog} | \href{https://aymanace2049.hashnode.dev}{aymanace2049.hashnode.dev}): Published \textbf{40+ technical articles} across all layers of the software stack covering AI/LLM systems, observability, system design, and distributed data infrastructure, explaining production trade-offs behind the code; featured in industry newsletters including the \textbf{eBPF newsletter}.
+  \item \textbf{Mastercard Frontend Engineering Whitepapers}: Authored company-wide whitepapers on accessibility and microfrontend architecture. Received \textbf{CTO recognition}, adopted as internal frontend engineering references, and circulated to \textbf{200 engineers}.
+  \item \textbf{Seminar: Kafka Ecosystem} (October 2018 | \href{https://drive.google.com/file/d/1txqBQZaRxxT7wu5csBuIHUfi8DrRvUMU/view?usp=sharing}{Report}): Delivered an undergraduate seminar on event-driven architecture covering Kafka Architecture, Kafka Streams, Kafka Connect, and AMQP messaging patterns.
+  \item \textbf{Seminar: Git \& Version Control Systems} (Parul University | \href{https://www.linkedin.com/posts/aymanapatel_starting-the-year-with-a-presentation-to-share-6618043239972855808-f8Dd/}{Post}): Presented Git workflows and version-control practices for undergraduate students.
+\end{itemize}
+
+\section{Technical Stack}
+{\small
+\textbf{Frontend \& Product:} TypeScript, React, Vite, Next.js, Redux Toolkit, RTK Query, Webpack, Module Federation, Figma, Playwright, Cypress, Jest, React Testing Library\\
+\textbf{AI, LLM \& Graph Systems:} PyTorch, LLM APIs, LangGraph, LangChain, ReAct Pattern, MCP, Chroma, RAG, Vector Databases, Transformers, LoRA, MoE, RoPE, KV Cache, Fine-Tuning, GAT/GraphSAGE, CUDA Profiling, \texttt{torch.compile}, DDP, SkyPilot\\
+\textbf{Backend \& Data:} Java, Spring, Spring Data JPA, Hibernate, Python, FastAPI, Django, Go (personal projects), REST APIs, Microservices, Event Sourcing, CQRS, PostgreSQL (JSONB), Oracle, MongoDB, Redis, Kafka, RabbitMQ, Debezium, DuckDB, Pandas, Polar\\
+\textbf{Cloud, Infra \& Security:} AWS (S3, Lambda, EC2), Docker, Kubernetes, Terraform, Localstack, Ansible, Jenkins, Gradle, Akamai CDN, Grafana, Prometheus, OpenTelemetry, Splunk, Dynatrace, eBPF, k6, OAuth 2.0, OWASP Top 10, MPGS, HSM/MDES
+}
+
+\end{document}

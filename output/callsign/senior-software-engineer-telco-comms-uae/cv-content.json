@@ -1,0 +1,216 @@
+{
+  "lang": "en",
+  "page_format": "a4",
+  "candidate": {
+    "name": "Ayman Patel",
+    "phone": "+44 7900 626876",
+    "email": "ayman.patel97@gmail.com",
+    "linkedin": {
+      "url": "https://linkedin.com/in/aymanapatel",
+      "display": "linkedin.com/in/aymanapatel"
+    },
+    "github": {
+      "url": "https://github.com/aymanapatel",
+      "display": "github.com/aymanapatel"
+    },
+    "portfolio": {
+      "url": "https://patelofthought.com/me",
+      "display": "patelofthought.com/me"
+    },
+    "location": "London, UK | Open to UAE relocation"
+  },
+  "summary": "Senior Software Engineer with **6+ years** at Mastercard delivering Java/Spring services, secure payments and distributed platforms. Owns changes from technical design and cross-country delivery through CI/CD and on-call support. Combines hands-on engineering with architecture leadership, team mentoring and recent AI engineering experience using Docker and Kubernetes.",
+  "competencies": [
+    "Java & Spring",
+    "Microservices & Kafka",
+    "Payments & Security",
+    "Resilience & Caching",
+    "CI/CD & On-call",
+    "Observability & Testing"
+  ],
+  "experience": [
+    {
+      "company": "Nebius Academy",
+      "role": "AI Engineering Fellow",
+      "location": "London, UK",
+      "dates": "March 2026 - May 2026",
+      "bullets": [
+        "Deployed distributed training across **2 Nvidia H100 nodes** on Kubernetes. Containerised pipelines with Docker and kept job specifications in version control.",
+        "Built AI agents with tool-output validation and deterministic business rules; cut **128-token** generation time from **0.943s to 0.141s** using KV caching.",
+        "Built a voice-agent pipeline that fell back to text when speech-service credentials were unavailable, keeping the workflow usable during configuration failures."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Senior Software Engineer",
+      "location": "Vadodara, India",
+      "dates": "March 2024 - August 2025",
+      "bullets": [
+        "Owned the B2B subscription payment workstream, connecting Mastercard Payment Gateway Services hosted fields to Java/Spring session-token services for tokenised recurring payments; shipped and supported the integration in production.",
+        "Implemented Resilience4j circuit breakers and retries across **5+ microservices**, improving system availability by **15%**; introduced Redis caching for frequently accessed API data.",
+        "Created and reviewed full-stack technical designs for a PostgreSQL JSONB-backed UI platform; implemented Spring/JPA APIs and Kafka event-sourcing flows.",
+        "Owned Jenkins CI/CD and joined the on-call rotation; used Dynatrace and Splunk for root-cause analysis of incidents and performance bottlenecks, reducing resolution time from **days to hours**.",
+        "Improved UI load performance by **30%** through Akamai CDN delivery; instrumented frontend traces and core web vitals with OpenTelemetry and Grafana.",
+        "Ran k6 load tests with results in InfluxDB to track latency and catch release regressions.",
+        "Led cross-country delivery as the de facto frontend/backend architect, covering UX and product responsibilities. Defined dependency boundaries and module versioning contracts for a microfrontend platform enabling **10+ teams** to release independently.",
+        "Coached **10+ teams** on accessibility, lifting WCAG compliance scores by **40%**; conducted **50+ full-stack technical interviews** assessing frontend and backend engineering skills."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer II",
+      "location": "Vadodara, India",
+      "dates": "March 2022 - February 2024",
+      "bullets": [
+        "Built greenfield Spring/Oracle/Hibernate services and React/TypeScript applications; maintained code quality and release standards, and built Gradle pipelines.",
+        "Secured service-to-service calls with Spring Security and OAuth 2.0; enforced access-token validation and authorisation across microservices.",
+        "Addressed OWASP Top 10 risks and remediated penetration-test findings across React and Java/Spring applications.",
+        "Validated API compatibility across versions using Spring Cloud Contract, adding contract-based tests for service-to-service integrations.",
+        "Profiled JVM services using flame graphs and garbage-collection diagnostics to identify CPU and memory bottlenecks.",
+        "Achieved **95% test coverage** with Jest, React Testing Library, Playwright and Cypress; cut CI end-to-end runtime from **8 hours to 3 hours** through parallelisation, selective retries and caching."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer I",
+      "location": "Vadodara, India",
+      "dates": "July 2019 - February 2022",
+      "bullets": [
+        "Designed REST APIs and BPMN, DMN and CMMN business rules for Camunda workflow automation.",
+        "Maintained an HSM integration for mobile encryption using MDES tokenisation; reviewed penetration-testing reports, prioritised findings by risk and delivered remediation to meet enterprise security standards.",
+        "Built Jenkins delivery pipelines for an Angular.js application."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineering Intern",
+      "location": "Vadodara, India",
+      "dates": "January 2019 - June 2019",
+      "bullets": [
+        "Built the MDES CardArt image service with Spring WebFlux and Reactive Streams for non-blocking delivery; reduced payloads with ImageMagick and used test-driven development to define behaviour and support safe refactoring."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "MSc Advanced Computer Science",
+      "org": "Queen Mary University of London, UK",
+      "year": "September 2025 - September 2026"
+    },
+    {
+      "title": "Bachelor of Computer Science",
+      "org": "Sardar Vallabhbhai Institute of Technology, India",
+      "year": "July 2015 - May 2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Web Accessibility Repair Platform",
+      "url": "https://github.com/aymanapatel/rl-a11y",
+      "tech": "AI-assisted accessibility",
+      "description": "Built an AI-assisted platform that checks websites for accessibility barriers and proposes fixes, using a dataset of **704 webpages**."
+    },
+    {
+      "name": "Go Microservices",
+      "url": "https://github.com/aymanapatel/golang-microservices",
+      "tech": "Go, REST, gRPC, Envoy",
+      "description": "Built REST and gRPC services with request validation, API documentation and Envoy load balancing in a personal project."
+    },
+    {
+      "name": "Java CLI using GraalVM",
+      "url": "https://github.com/aymanapatel/java-cli",
+      "tech": "Java, Picocli, GraalVM",
+      "description": "Built a Java CLI for the Stack Overflow API and compiled it to a native binary with GraalVM."
+    },
+    {
+      "name": "Phantom Fraud",
+      "tech": "Financial risk | Encode Hackathon, 3rd place",
+      "description": "Built a financial-risk tool that analyses Solana transactions and flags wash-trading patterns, including circular wallet flows and repeated token swaps."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Backend & data",
+      "items": "Java, Spring, Spring Security, OAuth 2.0, Quarkus, JPA, Hibernate, Kafka, Debezium, PostgreSQL, Oracle, Redis"
+    },
+    {
+      "category": "Delivery",
+      "items": "Docker, Kubernetes, AWS (S3, Lambda, EC2), Terraform, Jenkins, Gradle, CI/CD"
+    },
+    {
+      "category": "Testing & observability",
+      "items": "JUnit, Mockito, Testcontainers, Spring Cloud Contract, k6, Playwright, Grafana, Prometheus, OpenTelemetry, Splunk, Dynatrace"
+    },
+    {
+      "category": "Additional",
+      "items": "OWASP Top 10, JVM profiling, Spring WebFlux, Reactive Streams, HSM integration, MDES tokenisation, Python, React, TypeScript, FastAPI"
+    }
+  ],
+  "contributions": [
+    {
+      "label": "{Tech: Europe} Hackathon | London, UK | June 2026 | Most Secure Build Award (€1,000 cash)",
+      "bullets": [
+        "Built a platform connecting scientific research with venture capital and biotech by turning academic papers into investor-ready intelligence.",
+        "Enabled users to search in plain English, such as \"Ozempic in a pill\". An AI research agent expanded each query into scientific keywords, searched PubMed and OpenAlex via Tavily, and returned a scorecard covering the drug target, disease, mechanism and commercial viability.",
+        "Saved corresponding authors as leads in Attio CRM and added one-click R&D brief generation and a voice agent for hands-free review.",
+        "Received recognition from Aikido Security for the most secure codebase, with **zero issues detected**, despite last-minute demo preparation in an npm ecosystem.",
+        "Partners: Attio, Tavily and Google DeepMind."
+      ],
+      "group": "Hackathons"
+    },
+    {
+      "label": "Encode Hackathon | London, UK | 2025 | 3rd place",
+      "bullets": [
+        "Built Phantom Fraud, an AI-powered financial risk engine for the Solana blockchain.",
+        "Used Solana CLI, OpenRouter and Helius APIs to fetch and parse on-chain transactions and detect wash-trading patterns.",
+        "Designed heuristics for circular wallet flows, buyer-diversity concentration and repeated token swaps to flag inorganic volume."
+      ],
+      "group": "Hackathons"
+    },
+    {
+      "label": "AI Hackathon | Vadodara, India | March 2025 | 3rd place",
+      "bullets": [
+        "Built a UI generator that used Gemini Vision to interpret UX designs and generate React interfaces, backed by PGlite as an in-browser PostgreSQL store."
+      ],
+      "group": "Hackathons"
+    },
+    {
+      "label": "AI Hackathon | Vadodara, India | September 2024 | 2nd place",
+      "bullets": [
+        "Developed a RAG-based internal documentation search system using LangChain and the Chroma vector database.",
+        "Chunked and embedded internal documents, then exposed a Q&A interface that returned grounded answers with source references."
+      ],
+      "group": "Hackathons"
+    },
+    {
+      "label": "Technology Hackathon | Vadodara, India | 2023 | 2nd place",
+      "bullets": [
+        "Migrated a React application to Next.js, improving page-load performance and enabling server-side rendering and static generation for key routes."
+      ],
+      "group": "Hackathons"
+    },
+    {
+      "label": "Personal blog (Hashnode)",
+      "url": "https://aymanace2049.hashnode.dev",
+      "bullets": [
+        "Published **40+ technical articles** on AI/LLM systems, observability and distributed data infrastructure, explaining production trade-offs behind the code; work featured in industry newsletters, including the eBPF newsletter."
+      ],
+      "group": "Writing"
+    },
+    {
+      "label": "Frontend engineering whitepapers",
+      "bullets": [
+        "Authored company-wide whitepapers on accessibility and microfrontend architecture. They received CTO recognition, were adopted as internal frontend engineering references, and were circulated to **200 engineers**."
+      ],
+      "group": "Writing"
+    },
+    {
+      "label": "Undergraduate seminar: Kafka",
+      "url": "https://drive.google.com/file/d/1txqBQZaRxxT7wu5csBuIHUfi8DrRvUMU/view?usp=sharing",
+      "bullets": [
+        "Delivered an undergraduate seminar on event-driven architecture with Apache Kafka, covering Kafka architecture, AMQP, Kafka Streams and Kafka Connect."
+      ],
+      "group": "Writing"
+    }
+  ]
+}

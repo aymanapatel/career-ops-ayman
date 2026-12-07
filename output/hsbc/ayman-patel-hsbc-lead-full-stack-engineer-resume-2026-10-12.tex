@@ -57,6 +57,14 @@
       \textit{\small#3} & \textit{\small #4} \\
     \end{tabular*}\vspace{-7pt}
 }
+\newcommand{\resumeSubheadingWithDescription}[5]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \multicolumn{2}{l}{\parbox[t]{0.98\textwidth}{\textit{\small #5}}} \\
+    \end{tabular*}\vspace{-7pt}
+}
 \newcommand{\resumeSubheadingContinue}[2]{
   \vspace{-3pt}
     \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
@@ -99,12 +107,26 @@
 \section{Professional Summary}
 \small{Full-stack engineer with 6+ years of production experience and a track record of hands-on technical leadership across Java and Spring REST APIs, React and TypeScript platforms, microservices, PostgreSQL, Kafka, CI/CD, observability, and incident response at Mastercard. Led cross-region delivery as a de facto architect and product partner, enabled 10+ teams to release independently, and coached 10+ teams on engineering standards. Combines hands-on production delivery with architecture ownership, stakeholder alignment, and measurable process improvement.}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Technical Skills  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Technical Skills}
+\vspace{-7pt}
+\begin{itemize}
+[leftmargin=0.15in, label={}]\small{\item{
+        \textbf{Full-Stack Engineering}{: Java, Spring, Spring Data JPA, Hibernate, React, TypeScript, Redux Toolkit, REST APIs} \\
+        \textbf{Architecture and Data}{: Microservices, API Gateway, Event Sourcing, Kafka, PostgreSQL, Oracle, Redis} \\
+        \textbf{Delivery and Reliability}{: Jenkins, Gradle, Docker, Kubernetes, CI/CD, Resilience4j, Production Incident Response} \\
+        \textbf{Observability and Testing}{: Grafana, OpenTelemetry, Splunk, Dynatrace, k6, JUnit, Jest, Playwright, Cypress} \\
+        \textbf{Technical Leadership}{: Architecture Ownership, Cross-Region Delivery, Stakeholder Alignment, Engineering Coaching, Process Improvement} \\
+}}
+\end{itemize}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%  Experience  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Work Experience}
   \resumeSubHeadingListStart
-    \resumeSubheading
-      {Mastercard - Customer Onboarding Platform}{March 2024 - August 2025}
+    \resumeSubheadingWithDescription
+      {Mastercard}{March 2024 - August 2025}
       {Senior Software Engineer}{Vadodara, India}
+      {Owned architecture and delivery for a customer-onboarding platform spanning React/TypeScript frontends, Spring APIs, caching, observability, CI/CD and production incident response; translated PM requirements into technical specifications and drove cross-country delivery across engineering teams.}
       \resumeItemListStart
             \resumeItem{Led cross-region full-stack delivery as the de facto architect and product partner, translating stakeholder requirements into technical specifications and user stories while driving end-to-end production delivery.}
             \resumeItem{Drove the architecture and rollout of a Webpack Module Federation platform that enabled \textbf{10+ product teams} to ship reliable production changes on independent release cadences, cutting coordination from days to hours.}
@@ -114,40 +136,49 @@
             \resumeItem{Developed production backend services with \textbf{Spring, Spring Data JPA, Hibernate, REST APIs, API Gateway and Kafka} event-sourcing patterns for asynchronous, auditable flows.}
             \resumeItem{Used \textbf{PostgreSQL JSONB} to support dynamic form schemas without database migrations and introduced Redis caching to reduce repeated backend calls.}
             \resumeItem{Implemented Resilience4j Circuit Breaker and Retry patterns across \textbf{5+ microservices}, reducing cascading failures and improving system availability by \textbf{15\%}.}
-            \resumeItem{Owned frontend observability with Grafana and OpenTelemetry and ran k6 load tests backed by InfluxDB, exposing performance regressions before production releases.}
-            \resumeItem{Owned Jenkins CI/CD from staging to production and used Splunk, Grafana and Dynatrace for incident response, reducing diagnosis and recovery from days to hours.}
       \resumeItemListEnd
 
-    \resumeSubheading
-      {Mastercard - Franchise and Legal Solutions Platform}{March 2022 - February 2024}
+    \resumeSubheadingWithDescription
+      {Mastercard}{March 2022 - February 2024}
       {Software Engineer II}{Vadodara, India}
+      {Built greenfield React/TypeScript and Spring services for Mastercard's franchise and legal solution, with ownership of testing, performance, accessibility and release reliability.}
       \resumeItemListStart
             \resumeItem{Built greenfield full-stack applications with \textbf{Spring, Oracle, Hibernate, React and TypeScript}, serving as a core maintainer for engineering quality, release reliability and accessibility.}
             \resumeItem{Reduced the CI end-to-end test suite from \textbf{8 hours to 3 hours} through test splitting, parallel execution, selective retries and environment-level caching.}
+            \resumeItem{Owned Jenkins deployments from staging through production, including application migrations for each release.}
+            \resumeItem{Reduced incident MTTR from \textbf{days to hours} by correlating logs, metrics and traces across Splunk, Grafana and Dynatrace.}
+            \resumeItem{Ran k6 performance tests with \textbf{100 virtual users} to identify bottlenecks across the UI, service and database query layers before production releases.}
             \resumeItem{Created high-fidelity Figma prototypes in two days when no UX designer was available, aligning product managers and stakeholders before implementation.}
       \resumeItemListEnd
 
     \newpage
-    \resumeSubheading
-      {Mastercard - Workflow as a Service Platform}{July 2019 - February 2022}
+    \resumeSubheadingWithDescription
+      {Mastercard}{July 2019 - February 2022}
       {Software Engineer I}{Vadodara, India}
+      {Built enterprise workflow-automation and security-integrated services spanning REST APIs, BPMN/DMN/CMMN modelling, Jenkins delivery and MDES tokenisation.}
       \resumeItemListStart
             \resumeItem{Designed and delivered \textbf{RESTful APIs} for Camunda workflow automation and modelled complex business rules with BPMN, DMN and CMMN.}
-            \resumeItem{Designed a Jenkins CI/CD pipeline and maintained an HSM integration using MDES tokenisation, combining production delivery with security remediation.}
+            \resumeItem{Designed a \textbf{Jenkins CI/CD pipeline} for an Angular.js application using Grunt.js, automating repeatable delivery across environments.}
+            \resumeItem{Developed and maintained a \textbf{Hardware Security Module integration} using MDES tokenisation to secure card-data transmission across payment flows.}
+            \resumeItem{Reviewed penetration-testing reports, prioritised findings by risk and delivered remediations to maintain enterprise security standards.}
       \resumeItemListEnd
 
-    \resumeSubheading
-      {Mastercard - MDES CardArt}{January 2019 - June 2019}
+    \resumeSubheadingWithDescription
+      {Mastercard}{January 2019 - June 2019}
       {Software Engineering Intern}{Vadodara, India}
+      {Built a reactive Spring WebFlux image-serving service for MDES CardArt, focused on payload efficiency, asynchronous delivery and test-driven development.}
       \resumeItemListStart
-            \resumeItem{Built a backend image-serving service with Spring WebFlux and Reactive Streams, using ImageMagick compression and test-driven development for dependable asynchronous delivery.}
+            \resumeItem{Implemented a backend image-serving service for MDES CardArt and used \textbf{ImageMagick compression} to reduce payload size and improve response times.}
+            \resumeItem{Enabled non-blocking delivery with \textbf{Spring WebFlux and Reactive Streams}, using test-driven development to improve reliability and support safe refactoring.}
       \resumeItemListEnd
 
-    \resumeSubheading
+    \resumeSubheadingWithDescription
       {Nebius Academy}{March 2026 - May 2026}
       {AI Engineering Fellow}{London, United Kingdom}
+      {Completed an intensive AI/ML engineering fellowship covering agents, LLM architectures, MLOps, distributed training and inference optimisation on Nvidia H100 infrastructure.}
       \resumeItemListStart
             \resumeItem{Deployed distributed training on \textbf{Kubernetes across 2 Nvidia H100 nodes}, using Docker, version-controlled job specifications, SkyPilot and torchrun for reproducible delivery.}
+            \resumeItem{Containerised training pipelines with Docker and externalised tunable parameters into version-controlled YAML, enabling reproducible experiments without hardcoded configuration.}
             \resumeItem{Improved 128-token LLM generation from 0.943 seconds to \textbf{0.141 seconds (6.69x faster)} by implementing KV caching and preallocated sequence buffers.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
@@ -179,25 +210,22 @@
             \resumeItem{Architected an end-to-end platform covering \textbf{704 webpages}, improving page-level F1 by \textbf{34.1 points} and rule-level F1 by \textbf{30.6 points} over the initial architecture.}
       \resumeItemListEnd
 
-    \resumeProjectHeading
-      {\href{https://github.com/aymanapatel/java-cli}{\textbf{Java CLI using GraalVM}} \emph{$|$ Java, Picocli, GraalVM}}{}
-      \resumeItemListStart
-            \resumeItem{Built a Java CLI to query the Stack Overflow API, then compiled it to a native binary with GraalVM for zero-JVM-startup execution.}
-      \resumeItemListEnd
 \resumeSubHeadingListEnd
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Technical Skills  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Technical Skills}
-\vspace{-7pt}
-\begin{itemize}
-[leftmargin=0.15in, label={}]\small{\item{
-        \textbf{Full-Stack Engineering}{: Java, Spring, Spring Data JPA, Hibernate, React, TypeScript, Redux Toolkit, REST APIs} \\
-        \textbf{Architecture and Data}{: Microservices, API Gateway, Event Sourcing, Kafka, PostgreSQL, Oracle, Redis} \\
-        \textbf{Delivery and Reliability}{: Jenkins, Gradle, Docker, Kubernetes, CI/CD, Resilience4j, Production Incident Response} \\
-        \textbf{Observability and Testing}{: Grafana, OpenTelemetry, Splunk, Dynatrace, k6, JUnit, Jest, Playwright, Cypress} \\
-        \textbf{Technical Leadership}{: Architecture Ownership, Cross-Region Delivery, Stakeholder Alignment, Engineering Coaching, Process Improvement} \\
-}}
-\end{itemize}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  HACKATHONS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Selected Hackathons}
+  \resumeItemListStart
+        \resumeItem{\textbf{\{Tech: Europe\} Hackathon - Most Secure Build Award (2026):} Built an AI research platform that turned academic papers into investor-ready intelligence, integrated Attio CRM and passed Aikido Security analysis with zero detected issues.}
+        \resumeItem{\textbf{Encode Hackathon - 3rd Place (2025):} Built Phantom Fraud, an AI-powered financial-risk engine that analysed Solana transactions and detected wash-trading patterns using OpenRouter and Helius APIs.}
+        \resumeItem{\textbf{AI Hackathon - 3rd Place (2025):} Built a dynamic UI generator that converted UX designs into React interfaces using Gemini Vision and PGlite as an in-browser PostgreSQL store.}
+  \resumeItemListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  WRITING  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Technical Writing}
+  \resumeItemListStart
+        \resumeItem{\href{https://patelofthought.com/blog}{\textbf{Personal Blog:}} Published 40+ technical articles on AI/LLM systems, observability and distributed data infrastructure; work has been featured in industry newsletters including eBPF.}
+        \resumeItem{\textbf{Frontend Engineering Whitepapers:} Authored company-wide papers on accessibility and microfrontend architecture that earned CTO recognition, became internal reference material and circulated to \textbf{200 engineers}.}
+  \resumeItemListEnd
 
 %%%%  END  %%%%
 

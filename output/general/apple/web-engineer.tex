@@ -1,0 +1,173 @@
+% Apple Senior Frontend Engineer CV for Ayman Patel.
+% Content: cv.md, config/profile.yml, and details stated by the user in this conversation.
+% Visual reference: output/ktp-scotland-jw/jw-grant-ktp-resume.pdf (style only).
+% Compile with: pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error <file>.tex
+\documentclass[letterpaper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[letterpaper,left=0.46in,right=0.46in,top=0.31in,bottom=0.34in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage[colorlinks=true,urlcolor=linkteal]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{linkteal}{RGB}{43,106,108}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\raggedbottom
+\urlstyle{same}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+
+\newcommand{\resumeRole}[4]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\[1pt]
+    \textbf{#3} & \textit{#4}\\[3pt]
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeEducation}[4]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\[-1pt]
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeProject}[3]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{\href{#2}{#1}} & \textbf{\small #3}
+  \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeHackathon}[3]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\[-1pt]
+    \textit{#3} &
+  \end{tabular*}\vspace{-2pt}
+}
+\newenvironment{resumeBullets}{%
+  \begin{itemize}[leftmargin=0.19in,label=\textbullet,itemsep=0.2pt,topsep=0.8pt,parsep=0pt,partopsep=0pt]
+}{%
+  \end{itemize}\vspace{1pt}
+}
+\newcommand{\resumeContext}[1]{\noindent\textit{#1}\par\vspace{1pt}}
+
+\begin{document}
+\begin{center}
+  {\Huge\scshape Ayman Patel}\\[1pt]
+  \small London, UK \;|\; \href{mailto:ayman.patel97@gmail.com}{ayman.patel97@gmail.com} \;|\; +44 7900 626876\\[-1pt]
+  \small \href{https://linkedin.com/in/aymanapatel}{\faLinkedin\ linkedin.com/in/aymanapatel}
+  \quad \href{https://github.com/aymanapatel}{\faGithub\ github.com/aymanapatel}
+  \quad \href{https://patelofthought.com/me}{\faGlobe\ patelofthought.com/me}
+\end{center}
+\vspace{-10pt}
+
+\section{Professional Summary}
+Senior frontend-focused engineer with six years at Mastercard building React and TypeScript applications. Designed a micro-frontend platform used by 10+ product teams, improved UI load performance by 30\%, and helped teams build accessible, reusable components. Work also spans backend APIs, automated testing and AI tools that generate and repair frontend code.
+MSc Advanced Computer Science at Queen Mary University of London; AI Engineering Fellow at Nebius Academy.
+
+\section{Education}
+\resumeEducation{Queen Mary University of London}{London, UK}{MSc Advanced Computer Science}{Sep 2025 -- Sep 2026}
+\resumeEducation{Sardar Vallabhbhai Institute of Technology}{Surat, India}{Bachelor of Computer Science}{Jul 2015 -- May 2019}
+
+\section{Work Experience}
+
+
+\resumeRole{Mastercard}{Mar 2024 -- Aug 2025}{Senior Software Engineer}{Vadodara, India}
+\resumeContext{Worked on Mastercard's customer onboarding platform, building its React and TypeScript frontends and supporting APIs.}
+\begin{resumeBullets}
+  \item Designed the \textbf{React and TypeScript} micro-frontend architecture with \textbf{Webpack Module Federation}; \textbf{10+ product teams} could deploy independently, cutting release coordination from days to hours.
+  \item Owned the host shell built with \textbf{Redux Toolkit and React Query}, and wrote reusable \textbf{React Hooks} for micro-frontend modules. Defined shared dependencies, routing and versioning contracts so teams could update modules without breaking other applications.
+  \item Led Agile delivery across cross-country projects as the de facto architect, helping \textbf{10+ engineering teams} agree on coding standards and adopt automated checks in \textbf{code review} and CI. Turned product requirements into technical specifications, user stories and acceptance criteria.
+
+  \item Improved reusable React components in the frontend design system, raising \textbf{WCAG compliance scores by 40\%}. Coached \textbf{10+ teams} on semantic markup, focus management and ARIA, and ran team brown-bag sessions to explain the changes and answer questions.
+
+  \item Worked with designers and engineers across teams on Mastercard's central design system. Fixed bugs in its Styled Components-based CSS framework, adapted shared UI components to project needs, and extended Storybook tooling to work on Windows.
+\item Applied circuit breaker and retry design patterns across \textbf{5+ microservices}, reducing cascading failures during downstream outages and improving system availability by \textbf{15\%}.
+  \item Improved UI load performance by \textbf{30\%} through \textbf{Akamai CDN} migration and bundle-delivery optimisation; instrumented client-side traces and core web vitals with Grafana and OpenTelemetry.
+  \item Worked with product managers, UI/UX designers and backend engineers to agree on UI behaviour. Used Figma prototypes and technical specifications to resolve requirements before implementing and releasing features.
+  \item Built \textbf{Spring APIs} and designed a \textbf{PostgreSQL JSONB} model for configurable dynamic forms, letting business teams add fields without database migrations.
+\end{resumeBullets}
+
+\resumeRole{Mastercard}{Mar 2022 -- Feb 2024}{Software Engineer II}{Vadodara, India}
+\resumeContext{Worked on Mastercard's franchise and legal solution, building React and TypeScript applications alongside Spring services.}
+\begin{resumeBullets}
+    \item Used \textbf{test-driven development} to build APIs with \textbf{Spring, Spring Data JPA and Hibernate}, applying API Gateway patterns and \textbf{Kafka} event sourcing for asynchronous workflows with an audit trail.
+  \item Built greenfield \textbf{React and TypeScript} applications with Redux and React Query, alongside Spring and Oracle services.
+  \item Migrated application routing from \textbf{React Router v5 to v6}, updating route definitions and navigation behaviour across the frontend.
+  \item Improved Largest Contentful Paint (LCP) by \textbf{15\%} by adding server-side rendering to React applications with \textbf{Express.js and Node.js}.
+  \item Moved non-DOM work, including observability/APM and date-library processing, into \textbf{Web Workers} to keep the main thread available for UI interaction.
+  \item Built a widget with \textbf{React Context} for state management and the \textbf{CustomEvent API} to exchange messages between the application and a \textbf{Drupal} content management system.
+  \item Used \textbf{test-driven development} for frontend features with \textbf{Jest and React Testing Library}, alongside Playwright/Cypress end-to-end tests, reaching \textbf{95\% test coverage}. Split and parallelised the CI suite to cut runtime from \textbf{eight hours to three}.
+  \item Designed high-fidelity \textbf{Figma} prototypes for product managers in \textbf{two days} when no UX designer was available.
+\end{resumeBullets}
+
+\resumeRole{Mastercard}{Jul 2019 -- Feb 2022}{Software Engineer I}{Vadodara, India}
+
+\resumeContext{Worked on Workflow as a Service, building enterprise workflows and the APIs behind them.}
+\begin{resumeBullets}
+  \item Built \textbf{RESTful APIs} for Camunda workflow automation for enterprise worfllows in MAstercard.
+  \item Developed an HSM integration for MDES tokenisation and remediated security findings from penetration tests.
+\end{resumeBullets}
+
+
+
+
+
+\resumeRole{Mastercard}{Jan 2019 -- Jun 2019}{Software Engineering Intern}{Vadodara, India}
+\begin{resumeBullets}
+  \item Used \textbf{test-driven development} to build an MDES CardArt image-serving service with Spring WebFlux and Reactive Streams, adding ImageMagick compression for card images.
+\end{resumeBullets}
+
+\resumeRole{Nebius Academy}{Mar 2026 -- May 2026}{AI Engineering Fellow}{London, UK}
+\resumeContext{The UK programme covers \textbf{five modules}: AI agents, LLM architectures, MLOps, performance engineering and LLM post-training.}
+\begin{resumeBullets}
+  \item Built a \textbf{Python} research agent that checks figures in its answers against tool results, and a booking flow that applies business rules before confirming a request.
+  \item Cut generation time for 128 tokens from \textbf{0.943s to 0.141s} (\textbf{6.69x faster}) using \textbf{KV caching} and preallocated sequence buffers; packaged training jobs for repeatable cloud runs.
+\end{resumeBullets}
+
+
+
+\section{Projects}
+\resumeProject{Web Accessibility Repair Platform}{https://github.com/aymanapatel/rl-a11y}{React, FastAPI, Playwright, axe-core}
+Built accessibility repair with contextual information using trained Graph Neural Network and LLMs. Collected HTML, axe-core results, accessibility trees and screenshots from \textbf{custom dataset}; trained GAT/GraphSAGE models and constrained repair outputs to a schema, improving page-level F1 by \textbf{34.1 points} and rule-level F1 by \textbf{30.6 points}.\par\vspace{2pt}
+
+\resumeProject{Java GraphQL Services}{https://github.com/aymanapatel/graphql-app}{Java, GraphQL}Built a Spring Boot GraphQL service with query-depth limits, cursor-based pagination, DataLoader to avoid N+1 queries, file-upload mutations and JUnit 5 integration tests for schema validation.
+
+\resumeProject{Nebius Project}{https://github.com/aymanapatel/nebius-project}{Python, FastAPI, LLMs, Tree-sitter}
+Built a FastAPI and LLM service that summarises GitHub repositories. Used AST parsing and Tree-sitter to extract code structure, prioritise source files. The project secured admission to the Nebius AI Engineering Fellowship.\par\vspace{2pt}
+
+
+
+\section{Hackathons}
+\resumeHackathon{\{Tech: Europe\} Hackathon -- London, UK}{Jun 2026}{Most Secure Build Award (EUR 1,000 cash)}
+Built an AI research agent that searches papers through Tavily and produces a scorecard covering drug targets, disease, mechanism and commercial viability. Built in the npm ecosystem; won the \textbf{Most Secure Build award} after Aikido Security found \textbf{zero issues} in the codebase.\par\vspace{2pt}
+
+
+
+\resumeHackathon{AI Hackathon -- Vadodara, India}{Mar 2025}{3rd place}
+Built an AI-assisted UI builder that used a \textbf{vision model} to turn UX designs into \textbf{React} interfaces, with \textbf{PGlite} providing an in-browser PostgreSQL store. The project placed \textbf{third} at the hackathon.\par\vspace{2pt}
+\resumeHackathon{AI Hackathon -- Vadodara, India}{Sep 2024}{2nd place}
+Developed a RAG-based internal documentation search system using LangChain and Chroma vector database. Chunked internal docs, embedded them, and exposed a Q\&A interface that retrieved grounded answers with source references.\par\vspace{2pt}
+
+\resumeHackathon{Technology Hackathon -- Vadodara, India}{2023}{2nd place}
+Migrated a React application to Next.js, improving page load performance and enabling server-side rendering and static generation for key routes.
+
+\section{Technical Skills}
+\textbf{Frontend:} React, React Hooks, React Context, TypeScript, JavaScript, HTML, Redux Toolkit, React Query, RTK Query, React Router, Next.js, Vite, Webpack, Module Federation, Figma\\
+\textbf{Backend and data:} Node.js, Express.js, Python, GraphQL, RESTful APIs, FastAPI, Spring, PostgreSQL, Redis, Kafka; database design, event-driven architecture\\
+\textbf{Testing and quality:} Test-driven development, Jest, React Testing Library, Playwright, Cypress, axe-core, WCAG\\
+\textbf{Observability:} Grafana, OpenTelemetry, Dynatrace, Splunk\\
+\textbf{AI-assisted development:} Use Cursor, Claude Code, Codex and OpenCode with plugins and reusable skills in a spec-driven development workflow.
+
+\section{Writing}
+\textbf{Patel of Thought blog:} \href{https://patelofthought.com/blog}{patelofthought.com/blog} -- Wrote \textbf{40+ articles} on frontend engineering and system design.\\
+\textbf{Frontend engineering whitepapers:} Wrote accessibility and micro-frontend architecture papers that were recognised by the Mastercard CTO, circulated to \textbf{200 engineers} and adopted as internal references.
+
+\end{document}

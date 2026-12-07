@@ -1,0 +1,120 @@
+{
+  "name": "Ayman Patel",
+  "contact_line": "London, UK | +44 7900 626876",
+  "email": {"url": "ayman.patel97@gmail.com", "display": "ayman.patel97@gmail.com"},
+  "linkedin": {"url": "https://linkedin.com/in/aymanapatel", "display": "linkedin.com/in/aymanapatel"},
+  "github": {"url": "https://github.com/aymanapatel", "display": "github.com/aymanapatel"},
+  "summary": "Software engineer with 6+ years at Mastercard building production applications in TypeScript, React and Java/Spring. Delivered a microfrontend platform enabling 10+ teams to release independently, remediated application-security findings, and owned delivery through production support. Completed the Nebius AI Engineering Fellowship, building Python/PyTorch systems with Docker and Kubernetes and improving LLM inference speed by 6.69x. Combines end-to-end product ownership with hands-on AI engineering and performance analysis.",
+  "experience": [
+    {
+      "company": "Nebius Academy",
+      "role": "AI Engineering Fellow",
+      "location": "London, UK",
+      "dates": "March 2026 - May 2026",
+      "bullets": [
+        "Built transformer models in Python/PyTorch and improved LLM inference speed by **6.69x**, reducing generation time from 0.943s to 0.141s for 128 tokens through KV caching and preallocated buffers.",
+        "Containerised training pipelines with **Docker** and ran distributed training across 2 Nvidia H100 nodes on Kubernetes; version-controlled job configuration for reproducible experiments.",
+        "Ran learning-rate and batch-size grid searches for sentiment classification; profiled GPU kernels with torch.profiler and CUDA events to distinguish memory and compute bottlenecks."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Senior Software Engineer",
+      "location": "Vadodara, India",
+      "dates": "March 2024 - August 2025",
+      "bullets": [
+        "Drove a **React/TypeScript microfrontend platform** with Webpack Module Federation, enabling **10+ product teams** to deploy independently and cutting release coordination from days to hours.",
+        "Owned the payment workstream for a team-delivered B2B subscription capability: integrated React/JavaScript hosted payment fields with Java/Spring session-token services for tokenised recurring payments, then shipped and supported it in production.",
+        "Improved UI load performance by **30%** through Akamai CDN delivery; instrumented client traces and web vitals with Grafana and OpenTelemetry to track regressions.",
+        "Translated product requirements into technical specifications and user stories across countries; owned Jenkins delivery and diagnosed incidents with Splunk and Dynatrace, reducing resolution time from days to hours."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer II",
+      "location": "Vadodara, India",
+      "dates": "March 2022 - February 2024",
+      "bullets": [
+        "Built greenfield React/TypeScript and Java/Spring applications; secured service calls with Spring Security and OAuth 2.0, and remediated **OWASP Top 10** risks and penetration-test findings.",
+        "Wrote Jest/React Testing Library unit tests and Playwright/Cypress end-to-end tests, achieving **95% test coverage**; cut the CI end-to-end suite from 8 hours to 3 hours through parallel execution, test splitting and caching.",
+        "Created Figma prototypes in **2 days** without a dedicated UX designer to agree product flows with stakeholders; profiled JVM services with flame graphs and garbage-collection diagnostics."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer I",
+      "location": "Vadodara, India",
+      "dates": "July 2019 - February 2022",
+      "bullets": [
+        "Designed REST APIs and Camunda workflows; developed and maintained an HSM integration for MDES mobile encryption and tokenisation to secure card-data transmission.",
+        "Reviewed penetration-test reports, prioritised findings by risk and delivered remediation; built Angular.js deployment pipelines with Grunt.js and Jenkins."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineering Intern",
+      "location": "Vadodara, India",
+      "dates": "January 2019 - June 2019",
+      "bullets": [
+        "Built the MDES CardArt image-serving backend with Spring WebFlux and Reactive Streams for non-blocking delivery; compressed payloads with ImageMagick and practised test-driven development."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Phantom Fraud",
+      "context": "Fraud-detection prototype | Encode Hackathon, 3rd place",
+      "dates": "2025",
+      "bullets": [
+        "Built an AI-powered financial risk engine for Solana using Solana CLI, OpenRouter and Helius APIs to fetch and parse on-chain transactions and detect wash-trading patterns.",
+        "Designed heuristics for circular wallet flows, buyer-diversity concentration and repeated token swaps to flag inorganic trading volume."
+      ]
+    },
+    {
+      "name": "Web Accessibility Repair Platform",
+      "url": "https://github.com/aymanapatel/rl-a11y",
+      "context": "Python, FastAPI, React, Playwright",
+      "dates": "",
+      "bullets": [
+        "Architected an end-to-end platform using LLM-guided Browser Use and Playwright to collect aligned HTML, axe-core, accessibility-tree, visual and screenshot data for **704 webpages**.",
+        "Trained routed GAT/GraphSAGE specialists and generated schema-constrained repairs through FastAPI/React, improving page-level F1 by **34.1 points** and rule-level F1 by **30.6 points** over the initial architecture."
+      ]
+    },
+    {
+      "name": "Repository Summarizer",
+      "url": "https://github.com/aymanapatel/nebius-project",
+      "context": "Python, FastAPI, LLMs, AST, Tree-sitter",
+      "dates": "",
+      "bullets": [
+        "Built a service that generates human-readable GitHub repository summaries; extracted code skeletons with AST and Tree-sitter, prioritised source files and assembled context within a **7000-token** budget.",
+        "Secured admission to the Nebius AI Engineering Fellowship with this project."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Queen Mary University of London",
+      "location": "London, UK",
+      "degree": "MSc Advanced Computer Science",
+      "dates": "September 2025 - September 2026"
+    },
+    {
+      "institution": "Sardar Vallabhbhai Institute of Technology",
+      "location": "Surat, India",
+      "degree": "Bachelor of Computer Science | GPA: 7.9/10",
+      "dates": "July 2015 - May 2019"
+    }
+  ],
+  "awards": [
+    {"title": "Most Secure Build", "org": "{Tech: Europe} Hackathon, London", "year": "June 2026"}
+  ],
+  "skills": [
+    {"category": "Languages", "items": "TypeScript, JavaScript, Python, Java"},
+    {"category": "Application engineering", "items": "React, Redux Toolkit, RTK Query, Webpack Module Federation, Spring, FastAPI, REST APIs"},
+    {"category": "Security", "items": "Spring Security, OAuth 2.0, OWASP Top 10 remediation, HSM integration, tokenisation"},
+    {"category": "Cloud & containers", "items": "Docker, Kubernetes, AWS (S3, Lambda, EC2), Jenkins, Terraform"},
+    {"category": "Data & AI", "items": "PostgreSQL, Redis, Kafka, PyTorch, Scikit-learn, Pandas, LLMs"},
+    {"category": "Testing & analysis", "items": "Jest, React Testing Library, Playwright, Cypress, k6, Grafana, OpenTelemetry, torch.profiler"}
+  ],
+  "writing": "Published 40+ technical articles on AI/LLM systems, observability and distributed data infrastructure. Authored company-wide accessibility and microfrontend whitepapers circulated to 200 engineers."
+}

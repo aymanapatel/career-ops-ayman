@@ -1,0 +1,136 @@
+{
+  "name": "Ayman Patel",
+  "contact_line": "Senior Full-Stack Engineer | London, United Kingdom",
+  "email": {
+    "url": "ayman.patel97@gmail.com",
+    "display": "ayman.patel97@gmail.com"
+  },
+  "linkedin": {
+    "url": "https://linkedin.com/in/aymanapatel",
+    "display": "linkedin.com/in/aymanapatel"
+  },
+  "github": {
+    "url": "https://github.com/aymanapatel",
+    "display": "github.com/aymanapatel"
+  },
+  "summary": "Senior Full-Stack Engineer with 6+ years at Mastercard delivering customer-facing React/TypeScript applications and Java/Spring services. Owned architecture, API integration, testing, releases and production support; enabled 10+ product teams to deploy independently. Combines cross-functional technical leadership with hands-on agent loops, MCP tool use and context engineering from AI fellowship and personal projects.",
+  "experience": [
+    {
+      "company": "Nebius Academy",
+      "role": "AI Engineering Fellow",
+      "location": "London, UK",
+      "dates": "March 2026 - May 2026",
+      "bullets": [
+        "Built a LangGraph ReAct agent with autonomous tool-calling loops and output checks against tool logs; shared MCP tools across agent clients and enforced business rules through deterministic Python flows.",
+        "Implemented bidirectional agent handoffs using atomic file IPC to prevent race conditions; deployed reproducible Docker-based training jobs on Kubernetes with version-controlled configuration."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Senior Software Engineer",
+      "location": "Vadodara, India",
+      "dates": "March 2024 - August 2025",
+      "bullets": [
+        "Owned the payment workstream for a B2B subscription capability, integrating React hosted payment fields with Java/Spring APIs for tokenised recurring payments; shipped and supported the integration in production.",
+        "Drove React/TypeScript microfrontend architecture using Webpack Module Federation, enabling **10+ product teams** to deploy independently and cutting release coordination from days to hours.",
+        "Defined shared dependency boundaries, runtime module discovery and versioning contracts; built the host shell with Redux Toolkit and RTK Query for consistent state and API consumption.",
+        "Led cross-country delivery as the de facto frontend/backend architect, translating product requirements into technical designs and user stories and covering UX design when needed.",
+        "Developed Spring APIs with JPA/Hibernate, Kafka asynchronous flows and PostgreSQL JSONB forms; introduced Redis caching and circuit-breaker/retry patterns across **5+ microservices**, improving availability by **15%**.",
+        "Coached **10+ engineering teams** on accessible React patterns and embedded checks in code review and CI, lifting WCAG compliance scores by **40%**.",
+        "Owned Jenkins release pipelines and production incident diagnosis using Splunk, Grafana and Dynatrace, reducing mean time to resolution from days to hours."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer II",
+      "location": "Vadodara, India",
+      "dates": "March 2022 - February 2024",
+      "bullets": [
+        "Built greenfield React/TypeScript frontends and Spring/Oracle services; maintained frontend code quality, accessibility and performance standards and created Figma prototypes with product stakeholders.",
+        "Achieved **95% test coverage** with Jest, React Testing Library, Playwright and Cypress; reduced the CI end-to-end suite from **8 hours to 3 hours** through test splitting, parallel execution, selective retries and caching.",
+        "Secured service-to-service APIs with Spring Security and OAuth 2.0, remediated OWASP and penetration-test findings, and validated API compatibility with Spring Cloud Contract.",
+        "Improved UI load performance by **30%** through Akamai CDN delivery and bundle optimisation."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer I",
+      "location": "Vadodara, India",
+      "dates": "July 2019 - February 2022",
+      "bullets": [
+        "Designed REST APIs and Camunda workflows using BPMN, DMN and CMMN; built Jenkins delivery pipelines for an Angular.js application and maintained HSM integrations for MDES tokenisation."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineering Intern",
+      "location": "Vadodara, India",
+      "dates": "January 2019 - June 2019",
+      "bullets": [
+        "Built an image-serving backend with Spring WebFlux and Reactive Streams for non-blocking delivery; used TDD to define service behaviour and support safe refactoring."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Go Microservices",
+      "context": "Personal project | Go, Envoy, gRPC, Kubernetes",
+      "dates": "",
+      "bullets": [
+        "Built REST APIs with request validation and Swagger/OpenAPI documentation, progressing to Envoy-based service mesh/load balancing, Kubernetes and gRPC."
+      ]
+    },
+    {
+      "name": "Web Accessibility Repair Platform",
+      "context": "FastAPI, React, Playwright, LLM tools",
+      "dates": "",
+      "bullets": [
+        "Architected an end-to-end platform using LLM-guided Browser Use and Playwright to collect aligned page data for **704 webpages**; exposed schema-constrained repairs through FastAPI and React."
+      ]
+    },
+    {
+      "name": "Repository Summarizer",
+      "context": "Personal project | FastAPI, LLMs, Tree-sitter",
+      "dates": "",
+      "bullets": [
+        "Built a repository-summary service that extracts AST/code skeletons, prioritises source files and assembles grounded context within a **7000-token** budget."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Queen Mary University of London",
+      "location": "London, UK",
+      "degree": "MSc Advanced Computer Science",
+      "dates": "September 2025 - September 2026"
+    },
+    {
+      "institution": "Sardar Vallabhbhai Institute of Technology",
+      "location": "Surat, India",
+      "degree": "Bachelor of Computer Science",
+      "dates": "July 2015 - May 2019"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": "React, TypeScript, JavaScript, Redux Toolkit, RTK Query, Webpack Module Federation, Figma"
+    },
+    {
+      "category": "Backend & APIs",
+      "items": "Java, Spring, Python, FastAPI, REST APIs, PostgreSQL, Oracle, Redis, Kafka; Go (personal projects)"
+    },
+    {
+      "category": "Delivery & quality",
+      "items": "Jenkins, Docker, Kubernetes, Jest, React Testing Library, Playwright, Cypress, JUnit, Spring Cloud Contract"
+    },
+    {
+      "category": "Architecture & security",
+      "items": "Microservices, service mesh (personal project), OAuth 2.0, Spring Security, OpenTelemetry, Grafana, Dynatrace"
+    },
+    {
+      "category": "Agent engineering",
+      "items": "LangGraph, ReAct, MCP, agent orchestration, tool use, context engineering"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "Ayman Patel",
+  "contact_line": "London, UK | Open to UAE relocation | +44 7900 626876",
+  "email": {
+    "url": "ayman.patel97@gmail.com",
+    "display": "ayman.patel97@gmail.com"
+  },
+  "linkedin": {
+    "url": "https://linkedin.com/in/aymanapatel",
+    "display": "linkedin.com/in/aymanapatel"
+  },
+  "github": {
+    "url": "https://github.com/aymanapatel",
+    "display": "github.com/aymanapatel"
+  },
+  "experience": [
+    {
+      "company": "Nebius Academy",
+      "role": "AI Engineering Fellow",
+      "location": "London, UK",
+      "dates": "March 2026 - May 2026",
+      "bullets": [
+        "Deployed distributed training across **2 Nvidia H100 nodes** on Kubernetes. Containerised pipelines with Docker and kept job specifications in version control.",
+        "Built AI agents with tool-output validation and deterministic business rules; cut **128-token** generation time from **0.943s to 0.141s** using KV caching.",
+        "Built a voice-agent pipeline that fell back to text when speech-service credentials were unavailable, keeping the workflow usable during configuration failures."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Senior Software Engineer",
+      "location": "Vadodara, India",
+      "dates": "March 2024 - August 2025",
+      "bullets": [
+        "Owned the B2B subscription payment workstream, connecting Mastercard Payment Gateway Services hosted fields to Java/Spring session-token services for tokenised recurring payments; shipped and supported the integration in production.",
+        "Implemented Resilience4j circuit breakers and retries across **5+ microservices**, improving system availability by **15%**; introduced Redis caching for frequently accessed API data.",
+        "Created and reviewed full-stack technical designs for a PostgreSQL JSONB-backed UI platform; implemented Spring/JPA APIs and Kafka event-sourcing flows.",
+        "Owned Jenkins CI/CD and joined the on-call rotation; used Dynatrace and Splunk for root-cause analysis of incidents and performance bottlenecks, reducing resolution time from **days to hours**.",
+        "Improved UI load performance by **30%** through Akamai CDN delivery; instrumented frontend traces and core web vitals with OpenTelemetry and Grafana.",
+        "Ran k6 load tests with results in InfluxDB to track latency and catch release regressions.",
+        "Led cross-country delivery as the de facto frontend/backend architect, covering UX and product responsibilities. Defined dependency boundaries and module versioning contracts for a microfrontend platform enabling **10+ teams** to release independently.",
+        "Coached **10+ teams** on accessibility, lifting WCAG compliance scores by **40%**; conducted **50+ full-stack technical interviews** assessing frontend and backend engineering skills."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer II",
+      "location": "Vadodara, India",
+      "dates": "March 2022 - February 2024",
+      "bullets": [
+        "Built greenfield Spring/Oracle/Hibernate services and React/TypeScript applications; maintained code quality and release standards, and built Gradle pipelines.",
+        "Secured service-to-service calls with Spring Security and OAuth 2.0; enforced access-token validation and authorisation across microservices.",
+        "Addressed OWASP Top 10 risks and remediated penetration-test findings across React and Java/Spring applications.",
+        "Validated API compatibility across versions using Spring Cloud Contract, adding contract-based tests for service-to-service integrations.",
+        "Profiled JVM services using flame graphs and garbage-collection diagnostics to identify CPU and memory bottlenecks.",
+        "Achieved **95% test coverage** with Jest, React Testing Library, Playwright and Cypress; cut CI end-to-end runtime from **8 hours to 3 hours** through parallelisation, selective retries and caching."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineer I",
+      "location": "Vadodara, India",
+      "dates": "July 2019 - February 2022",
+      "bullets": [
+        "Designed REST APIs and BPMN, DMN and CMMN business rules for Camunda workflow automation.",
+        "Maintained an HSM integration for mobile encryption using MDES tokenisation; reviewed penetration-testing reports, prioritised findings by risk and delivered remediation to meet enterprise security standards.",
+        "Built Jenkins delivery pipelines for an Angular.js application."
+      ]
+    },
+    {
+      "company": "Mastercard",
+      "role": "Software Engineering Intern",
+      "location": "Vadodara, India",
+      "dates": "January 2019 - June 2019",
+      "bullets": [
+        "Built the MDES CardArt image service with Spring WebFlux and Reactive Streams for non-blocking delivery; reduced payloads with ImageMagick and used test-driven development to define behaviour and support safe refactoring."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Queen Mary University of London, UK",
+      "location": "",
+      "degree": "MSc Advanced Computer Science",
+      "dates": "September 2025 - September 2026"
+    },
+    {
+      "institution": "Sardar Vallabhbhai Institute of Technology, India",
+      "location": "",
+      "degree": "Bachelor of Computer Science",
+      "dates": "July 2015 - May 2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Web Accessibility Repair Platform",
+      "url": "https://github.com/aymanapatel/rl-a11y",
+      "context": "AI-assisted accessibility",
+      "bullets": [
+        "Built an AI-assisted platform that checks websites for accessibility barriers and proposes fixes, using a dataset of **704 webpages**."
+      ]
+    },
+    {
+      "name": "Go Microservices",
+      "url": "https://github.com/aymanapatel/golang-microservices",
+      "context": "Go, REST, gRPC, Envoy",
+      "bullets": [
+        "Built REST and gRPC services with request validation, API documentation and Envoy load balancing in a personal project."
+      ]
+    },
+    {
+      "name": "Java CLI using GraalVM",
+      "url": "https://github.com/aymanapatel/java-cli",
+      "context": "Java, Picocli, GraalVM",
+      "bullets": [
+        "Built a Java CLI for the Stack Overflow API and compiled it to a native binary with GraalVM."
+      ]
+    },
+    {
+      "name": "Phantom Fraud",
+      "context": "Financial risk | Encode Hackathon, 3rd place",
+      "bullets": [
+        "Built a financial-risk tool that analyses Solana transactions and flags wash-trading patterns, including circular wallet flows and repeated token swaps."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Backend & data",
+      "items": "Java, Spring, Spring Security, OAuth 2.0, Quarkus, JPA, Hibernate, Kafka, Debezium, PostgreSQL, Oracle, Redis"
+    },
+    {
+      "category": "Delivery",
+      "items": "Docker, Kubernetes, AWS (S3, Lambda, EC2), Terraform, Jenkins, Gradle, CI/CD"
+    },
+    {
+      "category": "Testing & observability",
+      "items": "JUnit, Mockito, Testcontainers, Spring Cloud Contract, k6, Playwright, Grafana, Prometheus, OpenTelemetry, Splunk, Dynatrace"
+    },
+    {
+      "category": "Additional",
+      "items": "OWASP Top 10, JVM profiling, Spring WebFlux, Reactive Streams, HSM integration, MDES tokenisation, Python, React, TypeScript, FastAPI"
+    }
+  ]
+}

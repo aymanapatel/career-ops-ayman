@@ -1,0 +1,102 @@
+% Target: Global Payments, Senior Software Engineer - Agentic Commerce, R0076186.
+% Sources: cv.md, config/profile.yml, and user statements in this conversation.
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\definecolor{heading}{HTML}{234B56}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=0.16in,topsep=2pt,itemsep=2pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{heading}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\raggedright
+\emergencystretch=2em
+\newcommand{\resumeRole}[4]{\textbf{#1}\hfill #2\\\textit{#3}\hfill\textit{#4}\par}
+\begin{document}
+\begin{center}
+{\LARGE\textbf{Ayman Patel}}\\[3pt]
+Senior Software Engineer | Java, Payments \& AI Agents\\[3pt]
+London, UK | +44 7900 626876 | \href{mailto:ayman.patel97@gmail.com}{ayman.patel97@gmail.com}\\
+\href{https://linkedin.com/in/aymanapatel}{linkedin.com/in/aymanapatel} | \href{https://github.com/aymanapatel}{github.com/aymanapatel} | \href{https://patelofthought.com/me}{patelofthought.com/me}
+\end{center}
+\vspace{-5pt}
+
+\section{Professional Summary}
+Software engineer with \textbf{6+ years of software engineering experience} building and operating production services at Mastercard, spanning Java/Spring APIs, payment gateway integration and tokenisation. Improved availability by 15\% across 5+ microservices. Practical interest in \textbf{AI agents and agentic workflows}, backed by LangGraph, MCP and deterministic validation coursework at Nebius Academy. Engage with \textbf{AI engineering communities through Nebius Academy} and technical forums through hackathons and conferences. Bring payments experience, production ownership and applied AI skills to agentic commerce.
+
+\section{Education}
+\textbf{MSc Advanced Computer Science}, Queen Mary University of London \hfill Sep 2025 -- Sep 2026\\
+\textbf{Bachelor of Computer Science}, Sardar Vallabhbhai Institute of Technology \hfill Jul 2015 -- May 2019
+
+\section{Professional Development}
+\resumeRole{Nebius Academy}{London, UK}{AI Engineering Fellow -- hands-on coursework}{Mar -- May 2026}
+\href{https://academy.nebius.com/ai-engineering-uk}{Programme} | \href{https://github.com/aymanapatel/nebius-assignments}{Assignment code and learning notes}
+\begin{itemize}
+  \item Built \textbf{LangGraph ReAct agents with LLM tool calling}, checking generated facts against logged tool outputs to detect unsupported claims automatically.
+  \item Implemented a \textbf{Rasa CALM} booking workflow that captured user booking intent and validated it against deterministic Python policy checks, enforcing deposit limits, capacity rules and time-based cutoffs before confirmation.
+  \item Designed a shared \textbf{MCP tool layer} for LangGraph, Rasa and voice clients, enabling dynamic tool discovery and reuse of common integration logic. Passed agent context between research and validation workflows using atomic file IPC to avoid race conditions.
+  \item Added \textbf{fallback paths} to a voice-agent pipeline, reverting to text mode with a visible warning when speech-service credentials were unavailable.
+  \item Deployed distributed training with \textbf{Docker, Kubernetes, SkyPilot and torchrun} across two NVIDIA H100 nodes, using environment-driven configuration and training metrics to investigate loss divergence.
+\end{itemize}
+
+\section{Professional Experience}
+\resumeRole{Mastercard}{Vadodara, India}{Senior Software Engineer}{Mar 2024 -- Aug 2025}
+\begin{itemize}
+  \item Took \textbf{end-to-end feature ownership} of payment platform integration for a team-delivered B2B subscription capability. Integrated \textbf{secure checkout and payment APIs} using MPGS hosted payment fields and Java/Spring gateway-session services for tokenised recurring payments; owned deployment and production support across frontend, backend and gateway systems.
+  \item Improved \textbf{reliability and resilience} across \textbf{5+ microservices} using Resilience4j circuit breakers and retries, reducing cascading failures and improving availability by \textbf{15\%}.
+  \item Owned Jenkins \textbf{CI/CD}, production monitoring and incident investigation with Splunk, Grafana and Dynatrace, reducing resolution time from \textbf{days to hours}. Instrumented frontend traces with OpenTelemetry and ran k6 performance tests to catch regressions.
+  \item Built \textbf{Spring APIs} and a PostgreSQL JSONB model for configurable forms; conducted \textbf{design reviews} and led \textbf{cross-system capability delivery} through cross-functional collaboration, translating requirements into technical specifications and user stories.
+  \item Designed a React/TypeScript microfrontend platform enabling \textbf{10+ product teams} to deploy independently; defined shared dependency and versioning contracts, cutting release coordination from days to hours.
+\end{itemize}
+
+\newpage
+\resumeRole{Mastercard}{Vadodara, India}{Software Engineer II}{Mar 2022 -- Feb 2024}
+\begin{itemize}
+  \item Built \textbf{Java/Spring backend services} with Oracle and Hibernate. Secured service-to-service communication using \textbf{Spring Security and OAuth 2.0}, enforcing access-token validation and authorisation across microservices.
+  \item Supported \textbf{production readiness} by validating \textbf{API contracts} across versions using \textbf{Spring Cloud Contract}, adding automated compatibility tests for service-to-service integrations.
+  \item Applied \textbf{secure coding} practices to address OWASP Top 10 risks and remediate penetration-test findings. Embedded accessibility checks into \textbf{code reviews} and CI while coaching engineering teams on maintainable patterns.
+  \item Wrote Jest, React Testing Library and Playwright/Cypress tests, achieving \textbf{95\% coverage}; split and parallelised the CI suite to cut runtime from \textbf{eight hours to three}.
+\end{itemize}
+
+\resumeRole{Mastercard}{Vadodara, India}{Software Engineer I}{Jul 2019 -- Feb 2022}
+\begin{itemize}
+  \item Developed and maintained \textbf{HSM integration for MDES tokenisation}, securing card-data transmission across payment flows and remediating security findings from penetration tests.
+  \item Designed and implemented \textbf{REST APIs} for Camunda workflow automation, modelled business rules with BPMN, DMN and CMMN, and delivered an Angular.js application through Grunt and Jenkins.
+\end{itemize}
+
+\resumeRole{Mastercard}{Vadodara, India}{Software Engineering Intern}{Jan -- Jun 2019}
+\begin{itemize}
+  \item Built an MDES CardArt image-serving service using \textbf{Spring WebFlux, Reactive Streams} and ImageMagick compression; practised test-driven development to support reliable asynchronous delivery and safe refactoring.
+\end{itemize}
+
+\section{Technical Skills}
+\textbf{Backend service development:} Java, Spring, Spring Data JPA, Hibernate, REST API design, FastAPI, Python, TypeScript, structured data handling (JSON, PostgreSQL JSONB).\\
+\textbf{Fintech, payments and security:} Payment gateways (MPGS), hosted checkout, tokenised recurring payments, MDES tokenisation, HSM integration, secure service design, authentication and authorisation (Spring Security, OAuth 2.0), OWASP Top 10; fraud and risk detection (Phantom Fraud hackathon prototype).\\
+\textbf{Public cloud systems and distributed services:} AWS (EC2, S3, Lambda), Docker, Kubernetes, Terraform, sandbox environments (LocalStack), Kafka, event sourcing, API Gateway, Resilience4j, PostgreSQL, Oracle, Redis.\\
+\textbf{Deployment and operations:} CI/CD, Jenkins, production support, operational discipline, monitoring, Grafana, OpenTelemetry, Splunk, Dynatrace, k6.\\
+\textbf{Testing and maintainability:} TDD, JUnit, Mockito, Spring Cloud Contract, Jest, Playwright, fast testing through CI test splitting and parallelisation, cross-functional collaboration.\\
+\textbf{AI agent integrations:} LangGraph, ReAct, Rasa CALM, MCP, LLM tool calling, deterministic validation before execution, tool-output verification, policy checks, fallback paths, LangChain, RAG.\\
+\textbf{Developer tooling and GitHub projects:} Service documentation with Swagger/OpenAPI (Go Microservices project), request validation, REST/gRPC sample applications; open-source tools including Docker, Kubernetes, Terraform and Jenkins.
+
+\section{Selected Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/aymanapatel/golang-microservices}{Go Microservices}:} Built REST and gRPC services with request validation, Swagger/OpenAPI developer documentation and Envoy-based routing and load balancing.
+  \item \textbf{\href{https://github.com/aymanapatel/nebius-project}{Repository Summarizer}:} Built a FastAPI and LLM service that summarises GitHub repositories, extracting code skeletons with AST and Tree-sitter and assembling context within a 7,000-token budget.
+\end{itemize}
+
+\section{Awards and Technical Writing}
+\begin{itemize}
+  \item \textbf{Most Secure Build, EUR 1,000 -- \{Tech: Europe\}, London (Jun 2026):} Built an AI research platform; Aikido Security detected zero issues in the codebase.
+  \item \textbf{3rd place -- Encode Hackathon, London (2025):} Built Phantom Fraud, an AI-powered Solana financial-risk prototype using OpenRouter and Helius APIs to detect wash-trading patterns.
+  \item Published \textbf{40+ technical articles} on AI/LLM systems, observability and distributed infrastructure. Authored accessibility and microfrontend whitepapers recognised by the Mastercard CTO and circulated to \textbf{200 engineers}.
+\end{itemize}
+\end{document}

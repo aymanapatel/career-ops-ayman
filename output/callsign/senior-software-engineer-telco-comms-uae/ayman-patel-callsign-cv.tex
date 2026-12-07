@@ -1,0 +1,197 @@
+%-------------------------
+% Career-Ops LaTeX CV Template
+% Based on: Gabriel Sison / sb2nov resume template
+% License: MIT
+%------------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Random Stuff %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\definecolor{CVLinkBlue}{RGB}{26,82,140}
+\hypersetup{colorlinks=true,urlcolor=CVLinkBlue,linkcolor=CVLinkBlue,citecolor=CVLinkBlue,pdfborder={0 0 0},pdftitle={Ayman Patel - Senior Software Engineer - Callsign},pdfauthor={Ayman Patel}}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Sections formatting
+\titleformat{\section}{
+  \vspace{0pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Commands  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{0pt}
+}
+\newcommand{\resumeSubheadingContinue}[2]{
+  \vspace{-3pt}
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{0pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+    \end{tabular*}\vspace{0pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{0pt}}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Heading  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=15mm,bottom=15mm,left=16mm,right=16mm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\renewcommand{\baselinestretch}{1.03}
+\titleformat{\section}{\large\bfseries\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\renewcommand{\resumeItem}[1]{\item {#1}}
+\renewcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=13pt,itemsep=2pt,topsep=3pt,parsep=0pt]}
+\renewcommand{\resumeItemListEnd}{\end{itemize}\vspace{1pt}}
+\renewcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={},itemsep=4pt,topsep=0pt,parsep=0pt]}
+\renewcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\renewcommand{\resumeSubheading}[4]{\item
+ {\bfseries #1}\hfill {\small #2}\\[-1pt]
+ {\itshape #3}\hfill {\small #4}\vspace{-2pt}}
+\renewcommand{\resumeProjectHeading}[2]{\item #1\hfill {\small #2}\vspace{-2pt}}
+\fancyfoot[R]{\small\thepage}
+
+\begin{document}
+\fontsize{10.5}{12.2}\selectfont
+\begin{center}
+{\LARGE\bfseries Ayman Patel}\\[3pt]
+{\large Senior Software Engineer | Java, Spring \& Payments}\\[4pt]
+{\small London, UK | Open to UAE relocation | \href{tel:+447900626876}{+44 7900 626876} | \href{mailto:ayman.patel97@gmail.com}{ayman.patel97@gmail.com}}\\[2pt]
+{\small \href{https://linkedin.com/in/aymanapatel}{linkedin.com/in/aymanapatel} | \href{https://github.com/aymanapatel}{github.com/aymanapatel} | \href{https://patelofthought.com/me}{patelofthought.com/me}}
+\end{center}
+\vspace{-6pt}
+\section{Professional Summary}
+Senior Software Engineer with \textbf{6+ years} at Mastercard delivering Java/Spring services, secure payments and distributed platforms. Owns changes from technical design and cross-country delivery through CI/CD and on-call support. Combines hands-on engineering with architecture leadership, team mentoring and recent AI engineering experience using Docker and Kubernetes.
+\section{Work Experience}
+\resumeSubHeadingListStart
+\resumeSubheading{Nebius Academy}{March 2026 - May 2026}{AI Engineering Fellow}{London, UK}
+\resumeItemListStart
+\resumeItem{Deployed distributed training across \textbf{2 Nvidia H100 nodes} on Kubernetes. Containerised pipelines with Docker and kept job specifications in version control.}
+\resumeItem{Built AI agents with tool-output validation and deterministic business rules; cut \textbf{128-token} generation time from \textbf{0.943s to 0.141s} using KV caching.}
+\resumeItem{Built a voice-agent pipeline that fell back to text when speech-service credentials were unavailable, keeping the workflow usable during configuration failures.}
+\resumeItemListEnd
+\resumeSubheading{Mastercard}{March 2024 - August 2025}{Senior Software Engineer}{Vadodara, India}
+\resumeItemListStart
+\resumeItem{Owned the B2B subscription payment workstream, connecting Mastercard Payment Gateway Services hosted fields to Java/Spring session-token services for tokenised recurring payments; shipped and supported the integration in production.}
+\resumeItem{Implemented Resilience4j circuit breakers and retries across \textbf{5+ microservices}, improving system availability by \textbf{15\%}; introduced Redis caching for frequently accessed API data.}
+\resumeItem{Created and reviewed full-stack technical designs for a PostgreSQL JSONB-backed UI platform; implemented Spring/JPA APIs and Kafka event-sourcing flows.}
+\resumeItem{Owned Jenkins CI/CD and joined the on-call rotation; used Dynatrace and Splunk for root-cause analysis of incidents and performance bottlenecks, reducing resolution time from \textbf{days to hours}.}
+\resumeItem{Improved UI load performance by \textbf{30\%} through Akamai CDN delivery; instrumented frontend traces and core web vitals with OpenTelemetry and Grafana.}
+\resumeItem{Ran k6 load tests with results in InfluxDB to track latency and catch release regressions.}
+\resumeItem{Led cross-country delivery as the de facto frontend/backend architect, covering UX and product responsibilities. Defined dependency boundaries and module versioning contracts for a microfrontend platform enabling \textbf{10+ teams} to release independently.}
+\resumeItem{Coached \textbf{10+ teams} on accessibility, lifting WCAG compliance scores by \textbf{40\%}; conducted \textbf{50+ full-stack technical interviews} assessing frontend and backend engineering skills.}
+\resumeItemListEnd
+\resumeSubheading{Mastercard}{March 2022 - February 2024}{Software Engineer II}{Vadodara, India}
+\resumeItemListStart
+\resumeItem{Built greenfield Spring/Oracle/Hibernate services and React/TypeScript applications; maintained code quality and release standards, and built Gradle pipelines.}
+\resumeItem{Secured service-to-service calls with Spring Security and OAuth 2.0; enforced access-token validation and authorisation across microservices.}
+\resumeItem{Addressed OWASP Top 10 risks and remediated penetration-test findings across React and Java/Spring applications.}
+\resumeItem{Validated API compatibility across versions using Spring Cloud Contract, adding contract-based tests for service-to-service integrations.}
+\resumeItem{Profiled JVM services using flame graphs and garbage-collection diagnostics to identify CPU and memory bottlenecks.}
+\resumeItem{Achieved \textbf{95\% test coverage} with Jest, React Testing Library, Playwright and Cypress; cut CI end-to-end runtime from \textbf{8 hours to 3 hours} through parallelisation, selective retries and caching.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\newpage
+\section{Work Experience (continued)}
+\resumeSubHeadingListStart
+\resumeSubheading{Mastercard}{July 2019 - February 2022}{Software Engineer I}{Vadodara, India}
+\resumeItemListStart
+\resumeItem{Designed REST APIs and BPMN, DMN and CMMN business rules for Camunda workflow automation.}
+\resumeItem{Maintained an HSM integration for mobile encryption using MDES tokenisation; reviewed penetration-testing reports, prioritised findings by risk and delivered remediation to meet enterprise security standards.}
+\resumeItemListEnd
+\resumeSubheading{Mastercard}{January 2019 - June 2019}{Software Engineering Intern}{Vadodara, India}
+\resumeItemListStart
+\resumeItem{Built the MDES CardArt image service with Spring WebFlux and Reactive Streams for non-blocking delivery; reduced payloads with ImageMagick and used test-driven development to define behaviour and support safe refactoring.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\section{Education}
+\textbf{MSc Advanced Computer Science}\hfill {\small September 2025 - September 2026}\\
+Queen Mary University of London, UK\\[3pt]
+\textbf{Bachelor of Computer Science}\hfill {\small July 2015 - May 2019}\\
+Sardar Vallabhbhai Institute of Technology, India
+\section{Projects}
+\noindent\href{https://github.com/aymanapatel/rl-a11y}{\textbf{Web Accessibility Repair Platform}}: Built an AI-assisted platform that checks websites for accessibility barriers and proposes fixes, using a dataset of \textbf{704 webpages}.\par\vspace{3pt}
+\noindent\href{https://github.com/aymanapatel/java-cli}{\textbf{Java CLI using GraalVM}}: Built a Java CLI for the Stack Overflow API and compiled it to a native binary with GraalVM.\par\vspace{3pt}
+
+\section{Hackathons \& Writing}
+\noindent \textbf{\{Tech: Europe\} Hackathon \textbar{} London, UK \textbar{} June 2026 \textbar{} Most Secure Build Award (€1,000 cash)}\par\nopagebreak[4]
+\resumeItemListStart
+\resumeItem{Built a platform connecting scientific research with venture capital and biotech by turning academic papers into investor-ready intelligence.}
+\resumeItemListEnd
+\noindent \textbf{Encode Hackathon \textbar{} London, UK \textbar{} 2025 \textbar{} 3rd place}\par\nopagebreak[4]
+\resumeItemListStart
+\resumeItem{Built Phantom Fraud, an AI-powered financial risk engine for the Solana blockchain.}
+
+\resumeItemListEnd
+\noindent \textbf{AI Hackathon \textbar{} Vadodara, India \textbar{} March 2025 \textbar{} 3rd place}\par\nopagebreak[4]
+\resumeItemListStart
+\resumeItem{Built a UI generator that used Gemini Vision to interpret UX designs and generate React interfaces, backed by PGlite as an in-browser PostgreSQL store.}
+\resumeItemListEnd
+\noindent \textbf{AI Hackathon \textbar{} Vadodara, India \textbar{} September 2024 \textbar{} 2nd place}\par\nopagebreak[4]
+\resumeItemListStart
+\resumeItem{Developed a RAG-based internal documentation search system using LangChain and the Chroma vector database.}
+
+\resumeItemListEnd
+\noindent \href{https://aymanace2049.hashnode.dev}{\textbf{Personal blog (Hashnode)}}\par\nopagebreak[4]
+\resumeItemListStart
+\resumeItem{Published \textbf{40+ technical articles} on AI/LLM systems, observability and distributed data infrastructure, explaining production trade-offs behind the code; work featured in industry newsletters, including eBPF.}
+\resumeItemListEnd
+\begin{samepage}
+\noindent \textbf{Frontend engineering whitepapers}\par\nopagebreak[4]
+\resumeItemListStart
+\resumeItem{Authored company-wide whitepapers on accessibility and microfrontend architecture. They received CTO recognition, were adopted as internal frontend engineering references, and were circulated to \textbf{200 engineers}.}
+\resumeItemListEnd
+\end{samepage}
+
+\section{Skills}
+{\small
+\textbf{Backend \& data}: Java, Spring, Spring Security, OAuth 2.0, Quarkus, JPA, Hibernate, Kafka, Debezium, PostgreSQL, Oracle, Redis\par
+\textbf{Delivery}: Docker, Kubernetes, AWS (S3, Lambda, EC2), Terraform, Jenkins, Gradle, CI/CD\par
+\textbf{Testing \& observability}: JUnit, Mockito, Testcontainers, Spring Cloud Contract, k6, Playwright, Grafana, Prometheus, OpenTelemetry, Splunk, Dynatrace\par
+\textbf{Additional}: OWASP Top 10, JVM profiling, Spring WebFlux, Reactive Streams, HSM integration, MDES tokenisation, Python, React, TypeScript, FastAPI\par
+}
+
+\end{document}
