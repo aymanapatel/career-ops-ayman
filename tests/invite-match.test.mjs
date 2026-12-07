@@ -1,13 +1,10 @@
 /**
- * tests/invite-match.test.mjs — regression tests for invite-match.mjs's ambiguous-
+ * invite-match.test.mjs — regression tests for invite-match.mjs's ambiguous-
  * match ranking, which is the part most likely to silently regress: a wrong
  * top candidate is worse than no candidate at all. Also covers the #2098
  * rejection-classification and --apply-to-Rejected additions.
  *
- * Run: node test-all.mjs --only invite-match
- *      Running the file directly prints the same ✅/❌ lines, but a
- *      discovered suite reports through the shared counters and never
- *      exits — so a direct run returns 0 even when assertions fail.
+ * Run: node invite-match.test.mjs
  */
 
 import { readFileSync, writeFileSync, mkdtempSync, rmSync } from 'fs';
